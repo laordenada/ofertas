@@ -94,10 +94,10 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
 </style></head><body>
 <header>
   <div><h1>Ofertas hogar: limpieza y cocina</h1>
-  <div class="sub">154 ofertas · 01/12/2026 02:02</div></div>
+  <div class="sub">155 ofertas · 01/12/2026 09:47</div></div>
   <div class="ctrl">
     <input type="search" id="q" placeholder="Filtrar…">
-    <details class="multi" id="cat" data-todas="Todas las categorías"><summary>Todas las categorías</summary><div class="opciones"><div class="acciones"><button type="button" class="sec" data-marcar="1">Marcar todas</button><button type="button" class="sec" data-marcar="0">Desmarcar todas</button></div><label><input type="checkbox" value="Otros"> Otros <span>(6)</span></label><label><input type="checkbox" value="🤖 Robot aspirador"> 🤖 Robot aspirador <span>(17)</span></label><label><input type="checkbox" value="🧹 Aspiradora"> 🧹 Aspiradora <span>(41)</span></label><label><input type="checkbox" value="☕ Cafetera"> ☕ Cafetera <span>(14)</span></label><label><input type="checkbox" value="🥤 Batidora / Licuadora"> 🥤 Batidora / Licuadora <span>(24)</span></label><label><input type="checkbox" value="🍞 Pequeño electro"> 🍞 Pequeño electro <span>(14)</span></label><label><input type="checkbox" value="🍟 Freidora de aire"> 🍟 Freidora de aire <span>(16)</span></label><label><input type="checkbox" value="♨️ Olla programable"> ♨️ Olla programable <span>(2)</span></label><label><input type="checkbox" value="📟 Microondas / Horno"> 📟 Microondas / Horno <span>(6)</span></label><label><input type="checkbox" value="🍲 Robot de cocina"> 🍲 Robot de cocina <span>(1)</span></label><label><input type="checkbox" value="🪟 Limpiacristales"> 🪟 Limpiacristales <span>(1)</span></label><label><input type="checkbox" value="♨️ Vapor"> ♨️ Vapor <span>(7)</span></label><label><input type="checkbox" value="🛋️ Tapicerías"> 🛋️ Tapicerías <span>(1)</span></label><label><input type="checkbox" value="🧽 Friegasuelos"> 🧽 Friegasuelos <span>(3)</span></label><label><input type="checkbox" value="💦 Hidrolimpiadora"> 💦 Hidrolimpiadora <span>(1)</span></label></div></details>
+    <details class="multi" id="cat" data-todas="Todas las categorías"><summary>Todas las categorías</summary><div class="opciones"><div class="acciones"><button type="button" class="sec" data-marcar="1">Marcar todas</button><button type="button" class="sec" data-marcar="0">Desmarcar todas</button></div><label><input type="checkbox" value="Otros"> Otros <span>(7)</span></label><label><input type="checkbox" value="🤖 Robot aspirador"> 🤖 Robot aspirador <span>(17)</span></label><label><input type="checkbox" value="🧹 Aspiradora"> 🧹 Aspiradora <span>(41)</span></label><label><input type="checkbox" value="☕ Cafetera"> ☕ Cafetera <span>(14)</span></label><label><input type="checkbox" value="🥤 Batidora / Licuadora"> 🥤 Batidora / Licuadora <span>(24)</span></label><label><input type="checkbox" value="🍞 Pequeño electro"> 🍞 Pequeño electro <span>(14)</span></label><label><input type="checkbox" value="🍟 Freidora de aire"> 🍟 Freidora de aire <span>(16)</span></label><label><input type="checkbox" value="♨️ Olla programable"> ♨️ Olla programable <span>(2)</span></label><label><input type="checkbox" value="📟 Microondas / Horno"> 📟 Microondas / Horno <span>(6)</span></label><label><input type="checkbox" value="🍲 Robot de cocina"> 🍲 Robot de cocina <span>(1)</span></label><label><input type="checkbox" value="🪟 Limpiacristales"> 🪟 Limpiacristales <span>(1)</span></label><label><input type="checkbox" value="♨️ Vapor"> ♨️ Vapor <span>(7)</span></label><label><input type="checkbox" value="🛋️ Tapicerías"> 🛋️ Tapicerías <span>(1)</span></label><label><input type="checkbox" value="🧽 Friegasuelos"> 🧽 Friegasuelos <span>(3)</span></label><label><input type="checkbox" value="💦 Hidrolimpiadora"> 💦 Hidrolimpiadora <span>(1)</span></label></div></details>
     <details class="multi" id="marca" data-todas="Todas las marcas"><summary>Todas las marcas</summary><div class="opciones"><div class="acciones"><button type="button" class="sec" data-marcar="1">Marcar todas</button><button type="button" class="sec" data-marcar="0">Desmarcar todas</button></div><label><input type="checkbox" value="Under Armour"> Under Armour <span>(1)</span></label></div></details>
     <select id="grupo"><option value="">Todas las búsquedas</option><option value="Bricolaje (hidrolimpiadoras)">Bricolaje (hidrolimpiadoras)</option><option value="Hogar y Cocina">Hogar y Cocina</option><option value="Subdepartamentos">Subdepartamentos</option></select>
     <select id="valmin" title="Valoración mínima"><option value="0">Cualquier valoración</option><option value="4">4,0★ o más</option><option value="4.3">4,3★ o más</option><option value="4.5">4,5★ o más</option></select>
@@ -123,9 +123,99 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <span id="contador"></span>
     <button id="copiar" disabled>Añadir a la cola (0)</button>
   </div>
-  <div class="chips"><button type="button" class="chip m-top" data-m="top">Marca top <span>1</span></button><button type="button" class="chip m-nueva" data-m="nueva">Oferta nueva <span>28</span></button><button type="button" class="chip m-ok" data-m="ok">Bajada real <span>22</span></button><button type="button" class="chip m-hist" data-m="hist">Mínimo histórico <span>24</span></button><button type="button" class="chip m-cupon" data-m="cupon">Cupón <span>1</span></button><button type="button" class="chip m-cc" data-m="cc">💰 Creator Connections <span>19</span></button><button type="button" class="chip m-rep" data-m="rep">3+ días en oferta <span>75</span></button><button type="button" class="chip m-masvendido" data-m="masvendido">Top ventas <span>3</span></button><button type="button" class="chip m-vendidos" data-m="vendidos">🛒 Comprados el mes pasado <span>86</span></button></div>
+  <div class="chips"><button type="button" class="chip m-top" data-m="top">Marca top <span>1</span></button><button type="button" class="chip m-nueva" data-m="nueva">Oferta nueva <span>27</span></button><button type="button" class="chip m-ok" data-m="ok">Bajada real <span>22</span></button><button type="button" class="chip m-hist" data-m="hist">Mínimo histórico <span>24</span></button><button type="button" class="chip m-cupon" data-m="cupon">Cupón <span>1</span></button><button type="button" class="chip m-cc" data-m="cc">💰 Creator Connections <span>19</span></button><button type="button" class="chip m-rep" data-m="rep">3+ días en oferta <span>72</span></button><button type="button" class="chip m-masvendido" data-m="masvendido">Top ventas <span>3</span></button><button type="button" class="chip m-vendidos" data-m="vendidos">🛒 Comprados el mes pasado <span>81</span></button><button type="button" class="chip m-eva" data-m="eva">Publicadas <span>1</span></button></div>
 </header>
 <main id="lista">
+<article class="card" data-dto="31" data-epc="0" data-precio="36.49" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo=""
+         data-cat="Otros" data-marca="" data-marcas=" tallanormal "
+         data-asin="B01KLXG14O" data-texto="remington cepillo alisador straight brush, cerámica avanzada anti-estática, 3 temperaturas hasta 230°c, cabezal para facilitar el alisado, interruptor encendido/apagado, neceser, cb7400 b01klxg14o ">
+  <label class="pick"><input type="checkbox" value="B01KLXG14O" data-desc="Remington Cepillo Alisador Straight Bru… · 36,49 € · -31%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B01KLXG14O?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-31%</span>
+    <img src="https://m.media-amazon.com/images/I/41pK8hXrdhL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B01KLXG14O?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Remington Cepillo Alisador Straight Brush, Cerámica Avanzada Anti-estática, 3 Temperaturas hasta 230°C, Cabezal para Facilitar el Alisado, Interruptor Encendido/Apagado, Neceser, CB7400</a>
+    <div class="precio"><b>36,49 €</b> <s>52,99 €</s></div>
+    
+    
+    <div class="tags"></div>
+    <div class="pie"> · <code>B01KLXG14O</code></div>
+  </div>
+</article>
+<article class="card" data-dto="50" data-epc="0" data-precio="37.5" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo=""
+         data-cat="Otros" data-marca="Under Armour" data-marcas=" tallanormal top "
+         data-asin="B0876PFLFQ" data-texto="under armour hombre ua knit track suit shirt b0876pflfq ">
+  <label class="pick"><input type="checkbox" value="B0876PFLFQ" data-desc="Under Armour Hombre UA Knit Track Suit… · 37,50 € · -50%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0876PFLFQ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-50%</span>
+    <img src="https://m.media-amazon.com/images/I/31QU0-HuQbL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0876PFLFQ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Under Armour Hombre UA Knit Track Suit Shirt</a>
+    <div class="precio"><b>37,50 €</b> <s>75,00 €</s></div>
+    
+    
+    <div class="tags"><span class="tag top">🏷️ Under Armour</span></div>
+    <div class="pie"> · <code>B0876PFLFQ</code></div>
+  </div>
+</article>
+<article class="card" data-dto="32" data-epc="0" data-precio="7.45" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo=""
+         data-cat="Otros" data-marca="" data-marcas=" cc tallanormal "
+         data-asin="B0009JJZ94" data-texto="fackelmann espumador de leche portátil para café capuccino y té matcha 14.000 rpm b0009jjz94 ">
+  <label class="pick"><input type="checkbox" value="B0009JJZ94" data-desc="Fackelmann Espumador de Leche Portátil… · 7,45 € · -32%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0009JJZ94?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-32%</span>
+    <img src="https://m.media-amazon.com/images/I/21ZdAYeVMqL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0009JJZ94?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Fackelmann Espumador de Leche Portátil para Café Capuccino y Té Matcha 14.000 RPM</a>
+    <div class="precio"><b>7,45 €</b> <s>10,99 €</s></div>
+    
+    
+    <div class="tags"><span class="tag cc">💰 Creator Connections · EPC hasta 0,06 €</span></div>
+    <div class="pie"> · <code>B0009JJZ94</code></div>
+  </div>
+</article>
+<article class="card" data-dto="18" data-epc="0" data-precio="40.9" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo=""
+         data-cat="Otros" data-marca="" data-marcas=" tallanormal "
+         data-asin="B003TOL0J4" data-texto="bra efficient | plancha lisa aluminio fundido 45 cm, inducción | aluminio fundido con antiadherente, apta para todo tipo de cocinas incluida inducción, libre de pfoa b003tol0j4 ">
+  <label class="pick"><input type="checkbox" value="B003TOL0J4" data-desc="BRA Efficient | Plancha Lisa Aluminio F… · 40,90 € · -18%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B003TOL0J4?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-18%</span>
+    <img src="https://m.media-amazon.com/images/I/315FUQBR9tL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B003TOL0J4?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">BRA Efficient | Plancha Lisa Aluminio Fundido 45 Cm, inducción | Aluminio fundido con antiadherente, apta para todo tipo de cocinas incluida inducción, libre de PFOA</a>
+    <div class="precio"><b>40,90 €</b> <s>49,99 €</s></div>
+    
+    
+    <div class="tags"></div>
+    <div class="pie"> · <code>B003TOL0J4</code></div>
+  </div>
+</article>
+<article class="card" data-dto="9" data-epc="0" data-precio="39.99" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo=""
+         data-cat="Otros" data-marca="" data-marcas=" tallanormal "
+         data-asin="B08JM1HWMZ" data-texto="yaheetech árbol de navidad artificial grande 152cm de pvc 718 puntas verde | apariencia vital y exuberante, soporte metálico, resistente al fuego, para interiores y exteriores, decoración navideña b08jm1hwmz ">
+  <label class="pick"><input type="checkbox" value="B08JM1HWMZ" data-desc="Yaheetech Árbol de Navidad Artificial G… · 39,99 € · -9%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B08JM1HWMZ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-9%</span>
+    <img src="https://m.media-amazon.com/images/I/51xoWc+WKKL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B08JM1HWMZ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Yaheetech Árbol de Navidad Artificial Grande 152cm de PVC 718 Puntas Verde | Apariencia Vital y Exuberante, Soporte Metálico, Resistente al Fuego, para Interiores y Exteriores, Decoración Navideña</a>
+    <div class="precio"><b>39,99 €</b> <s>43,96 €</s></div>
+    
+    
+    <div class="tags"></div>
+    <div class="pie"> · <code>B08JM1HWMZ</code></div>
+  </div>
+</article>
+<article class="card" data-dto="13" data-epc="0" data-precio="51.95" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo=""
+         data-cat="Otros" data-marca="" data-marcas=" eva tallanormal "
+         data-asin="B0D3LBJD6P" data-texto="medisana ah 663 humidificador ultrasónico, nebulizador con higrómetro | ambientador silencioso con pantalla led, temporizador y modo sleep, umificador para bebes, oficina, dormitorio, salón b0d3lbjd6p ">
+  <label class="pick"><input type="checkbox" value="B0D3LBJD6P" data-desc="Medisana AH 663 humidificador ultrasóni… · 51,95 € · -13%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0D3LBJD6P?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-13%</span>
+    <img src="https://m.media-amazon.com/images/I/21fYuMmkCxL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0D3LBJD6P?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Medisana AH 663 humidificador ultrasónico, nebulizador con higrómetro | ambientador silencioso con pantalla LED, temporizador y modo sleep, umificador para bebes, oficina, dormitorio, salón</a>
+    <div class="precio"><b>51,95 €</b> <s>59,95 €</s></div>
+    
+    
+    <div class="tags"><span class="tag eva">📤 Ya en Eva (2026-11-25 12:51)</span></div>
+    <div class="pie"> · <code>B0D3LBJD6P</code></div>
+  </div>
+</article>
 <article class="card" data-dto="72" data-epc="0" data-precio="169.98" data-val="4.5" data-opi="253" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina | Subdepartamentos"
          data-cat="🤖 Robot aspirador" data-marca="" data-marcas=" hist nueva ok tallanormal "
          data-asin="B0GVNGBGL7" data-texto="lefant m2 plus robot aspirador y fregasuelos con vaciado automático polvo | 6000pa, 140min autonomía, navegación láser dtof, mapeo del hogar, limpieza personalizada, wifi 2,4g/5g/alexa/app, blanco b0gvngbgl7 hogar y cocina · subdepartamentos">
@@ -199,21 +289,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio recomendado</span><span class="tag ">-0% vs mín. 30 días (172,73 €)</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,55 €</span></div>
     <div class="pie">Hogar y Cocina · <code>B0GQVG2D3Z</code></div>
-  </div>
-</article>
-<article class="card" data-dto="50" data-epc="0" data-precio="37.5" data-val="0" data-opi="0" data-vend="1000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
-         data-cat="Otros" data-marca="Under Armour" data-marcas=" min90 tallanormal top vendidos "
-         data-asin="B0876PFLFQ" data-texto="under armour hombre ua knit track suit shirt b0876pflfq hogar y cocina">
-  <label class="pick"><input type="checkbox" value="B0876PFLFQ" data-desc="Under Armour Hombre UA Knit Track Suit… · 37,50 € · -50%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0876PFLFQ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-50%</span>
-    <img src="https://m.media-amazon.com/images/I/31QU0-HuQbL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0876PFLFQ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Under Armour Hombre UA Knit Track Suit Shirt</a>
-    <div class="precio"><b>37,50 €</b> <s>75,00 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 1.000+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag top">🏷️ Under Armour</span><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Hogar y Cocina · <code>B0876PFLFQ</code></div>
   </div>
 </article>
 <article class="card" data-dto="50" data-epc="0" data-precio="70.15" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
@@ -756,21 +831,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Hogar y Cocina · <code>B09MWMJG76</code></div>
   </div>
 </article>
-<article class="card" data-dto="32" data-epc="0" data-precio="7.45" data-val="0" data-opi="0" data-vend="600" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
-         data-cat="Otros" data-marca="" data-marcas=" cc rep tallanormal vendidos "
-         data-asin="B0009JJZ94" data-texto="fackelmann espumador de leche portátil para café capuccino y té matcha 14.000 rpm b0009jjz94 hogar y cocina">
-  <label class="pick"><input type="checkbox" value="B0009JJZ94" data-desc="Fackelmann Espumador de Leche Portátil… · 7,45 € · -32%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0009JJZ94?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-32%</span>
-    <img src="https://m.media-amazon.com/images/I/21ZdAYeVMqL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0009JJZ94?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Fackelmann Espumador de Leche Portátil para Café Capuccino y Té Matcha 14.000 RPM</a>
-    <div class="precio"><b>7,45 €</b> <s>10,99 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 600+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,06 €</span></div>
-    <div class="pie">Hogar y Cocina · <code>B0009JJZ94</code></div>
-  </div>
-</article>
 <article class="card" data-dto="32" data-epc="0" data-precio="31.48" data-val="4.4" data-opi="417" data-vend="100" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
          data-cat="🍞 Pequeño electro" data-marca="" data-marcas=" tallanormal vendidos "
          data-asin="B0GFMD8XRV" data-texto="babacom envasadora al vacío doméstica y selladora al vacío inalámbrica de mano con 20bolsas reutilizables para congelador,-60kpa,sellado 1 toque y modo pulsante para cocción por lotes y almacenamiento b0gfmd8xrv hogar y cocina">
@@ -814,21 +874,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio recomendado</span><span class="tag ">-6% vs mín. 30 días (86,56 €)</span></div>
     <div class="pie">Subdepartamentos · <code>B09SZP9T69</code></div>
-  </div>
-</article>
-<article class="card" data-dto="31" data-epc="0" data-precio="36.49" data-val="0" data-opi="0" data-vend="700" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
-         data-cat="Otros" data-marca="" data-marcas=" rep tallanormal vendidos "
-         data-asin="B01KLXG14O" data-texto="remington cepillo alisador straight brush, cerámica avanzada anti-estática, 3 temperaturas hasta 230°c, cabezal para facilitar el alisado, interruptor encendido/apagado, neceser, cb7400 b01klxg14o hogar y cocina">
-  <label class="pick"><input type="checkbox" value="B01KLXG14O" data-desc="Remington Cepillo Alisador Straight Bru… · 36,49 € · -31%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B01KLXG14O?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-31%</span>
-    <img src="https://m.media-amazon.com/images/I/41pK8hXrdhL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B01KLXG14O?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Remington Cepillo Alisador Straight Brush, Cerámica Avanzada Anti-estática, 3 Temperaturas hasta 230°C, Cabezal para Facilitar el Alisado, Interruptor Encendido/Apagado, Neceser, CB7400</a>
-    <div class="precio"><b>36,49 €</b> <s>52,99 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 700+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
-    <div class="pie">Hogar y Cocina · <code>B01KLXG14O</code></div>
   </div>
 </article>
 <article class="card" data-dto="31" data-epc="0" data-precio="68.58" data-val="0" data-opi="0" data-vend="1000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
@@ -1731,21 +1776,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Hogar y Cocina · <code>B0HNK1NB6R</code></div>
   </div>
 </article>
-<article class="card" data-dto="18" data-epc="0" data-precio="40.9" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
-         data-cat="Otros" data-marca="" data-marcas=" min90 rep tallanormal vendidos "
-         data-asin="B003TOL0J4" data-texto="bra efficient | plancha lisa aluminio fundido 45 cm, inducción | aluminio fundido con antiadherente, apta para todo tipo de cocinas incluida inducción, libre de pfoa b003tol0j4 hogar y cocina">
-  <label class="pick"><input type="checkbox" value="B003TOL0J4" data-desc="BRA Efficient | Plancha Lisa Aluminio F… · 40,90 € · -18%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B003TOL0J4?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-18%</span>
-    <img src="https://m.media-amazon.com/images/I/315FUQBR9tL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B003TOL0J4?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">BRA Efficient | Plancha Lisa Aluminio Fundido 45 Cm, inducción | Aluminio fundido con antiadherente, apta para todo tipo de cocinas incluida inducción, libre de PFOA</a>
-    <div class="precio"><b>40,90 €</b> <s>49,99 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 200+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
-    <div class="pie">Hogar y Cocina · <code>B003TOL0J4</code></div>
-  </div>
-</article>
 <article class="card" data-dto="18" data-epc="0" data-precio="83.9" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
          data-cat="🥤 Batidora / Licuadora" data-marca="" data-marcas=" rep tallanormal "
          data-asin="B0GWJZJSFG" data-texto="black+decker - licuadora prensado en frío, boca 110 mm, reverse, 800 ml b0gwjzjsfg hogar y cocina">
@@ -2419,21 +2449,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
     <div class="pie">Hogar y Cocina · <code>B0F8VMX2VP</code></div>
-  </div>
-</article>
-<article class="card" data-dto="9" data-epc="0" data-precio="39.99" data-val="0" data-opi="0" data-vend="100" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Hogar y Cocina"
-         data-cat="Otros" data-marca="" data-marcas=" min90 nueva tallanormal vendidos "
-         data-asin="B08JM1HWMZ" data-texto="yaheetech árbol de navidad artificial grande 152cm de pvc 718 puntas verde | apariencia vital y exuberante, soporte metálico, resistente al fuego, para interiores y exteriores, decoración navideña b08jm1hwmz hogar y cocina">
-  <label class="pick"><input type="checkbox" value="B08JM1HWMZ" data-desc="Yaheetech Árbol de Navidad Artificial G… · 39,99 € · -9%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B08JM1HWMZ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-9%</span>
-    <img src="https://m.media-amazon.com/images/I/51xoWc+WKKL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B08JM1HWMZ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Yaheetech Árbol de Navidad Artificial Grande 152cm de PVC 718 Puntas Verde | Apariencia Vital y Exuberante, Soporte Metálico, Resistente al Fuego, para Interiores y Exteriores, Decoración Navideña</a>
-    <div class="precio"><b>39,99 €</b> <s>43,96 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 100+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio recomendado</span><span class="tag ">-1% vs mín. 30 días (40,37 €)</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
-    <div class="pie">Hogar y Cocina · <code>B08JM1HWMZ</code></div>
   </div>
 </article></main>
 <script>
