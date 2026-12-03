@@ -94,12 +94,12 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
 </style></head><body>
 <header>
   <div><h1>Ofertas tecnología</h1>
-  <div class="sub">106 ofertas · 03/12/2026 02:48</div></div>
+  <div class="sub">108 ofertas · 03/12/2026 07:28</div></div>
   <div class="ctrl">
     <input type="search" id="q" placeholder="Filtrar…">
-    <details class="multi" id="cat" data-todas="Todas las categorías"><summary>Todas las categorías</summary><div class="opciones"><div class="acciones"><button type="button" class="sec" data-marcar="1">Marcar todas</button><button type="button" class="sec" data-marcar="0">Desmarcar todas</button></div><label><input type="checkbox" value="Otros"> Otros <span>(2)</span></label><label><input type="checkbox" value="📱 Móvil"> 📱 Móvil <span>(14)</span></label><label><input type="checkbox" value="⌚ Smartwatch"> ⌚ Smartwatch <span>(23)</span></label><label><input type="checkbox" value="📲 Tablet"> 📲 Tablet <span>(6)</span></label><label><input type="checkbox" value="🎧 Auriculares"> 🎧 Auriculares <span>(10)</span></label><label><input type="checkbox" value="🔊 Altavoz"> 🔊 Altavoz <span>(7)</span></label><label><input type="checkbox" value="🖨️ Impresora"> 🖨️ Impresora <span>(5)</span></label><label><input type="checkbox" value="📺 TV"> 📺 TV <span>(18)</span></label><label><input type="checkbox" value="🔋 Powerbank"> 🔋 Powerbank <span>(4)</span></label><label><input type="checkbox" value="📶 Router"> 📶 Router <span>(3)</span></label><label><input type="checkbox" value="💾 Disco / SSD"> 💾 Disco / SSD <span>(6)</span></label><label><input type="checkbox" value="🖥️ Monitor"> 🖥️ Monitor <span>(8)</span></label></div></details>
+    <details class="multi" id="cat" data-todas="Todas las categorías"><summary>Todas las categorías</summary><div class="opciones"><div class="acciones"><button type="button" class="sec" data-marcar="1">Marcar todas</button><button type="button" class="sec" data-marcar="0">Desmarcar todas</button></div><label><input type="checkbox" value="Otros"> Otros <span>(2)</span></label><label><input type="checkbox" value="⌚ Smartwatch"> ⌚ Smartwatch <span>(18)</span></label><label><input type="checkbox" value="📲 Tablet"> 📲 Tablet <span>(6)</span></label><label><input type="checkbox" value="🎧 Auriculares"> 🎧 Auriculares <span>(9)</span></label><label><input type="checkbox" value="🔊 Altavoz"> 🔊 Altavoz <span>(7)</span></label><label><input type="checkbox" value="📱 Móvil"> 📱 Móvil <span>(16)</span></label><label><input type="checkbox" value="🖨️ Impresora"> 🖨️ Impresora <span>(5)</span></label><label><input type="checkbox" value="📶 Router"> 📶 Router <span>(6)</span></label><label><input type="checkbox" value="📺 TV"> 📺 TV <span>(14)</span></label><label><input type="checkbox" value="🔋 Powerbank"> 🔋 Powerbank <span>(8)</span></label><label><input type="checkbox" value="💾 Disco / SSD"> 💾 Disco / SSD <span>(6)</span></label><label><input type="checkbox" value="🖥️ Monitor"> 🖥️ Monitor <span>(10)</span></label><label><input type="checkbox" value="💻 Portátil"> 💻 Portátil <span>(1)</span></label></div></details>
     
-    <select id="grupo"><option value="">Todas las búsquedas</option><option value="Informatica">Informatica</option><option value="Moviles">Moviles</option></select>
+    <select id="grupo"><option value="">Todas las búsquedas</option><option value="Auriculares">Auriculares</option><option value="Informatica">Informatica</option><option value="Moviles">Moviles</option><option value="Powerbanks (accesorios móvil)">Powerbanks (accesorios móvil)</option><option value="Subdepartamentos">Subdepartamentos</option></select>
     <select id="valmin" title="Valoración mínima"><option value="0">Cualquier valoración</option><option value="4">4,0★ o más</option><option value="4.3">4,3★ o más</option><option value="4.5">4,5★ o más</option></select>
     <select id="vendmin" title="Comprados el mes pasado"><option value="0">Cualquier venta</option><option value="50">50+ al mes</option><option value="100">100+ al mes</option><option value="300">300+ al mes</option><option value="1000">1.000+ al mes</option></select>
     <label>Dto. <input type="number" id="dtomin" min="0" max="100" step="5" value="0" title="mínimo">
@@ -123,24 +123,9 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <span id="contador"></span>
     <button id="copiar" disabled>Añadir a la cola (0)</button>
   </div>
-  <div class="chips"><button type="button" class="chip m-nueva" data-m="nueva">Oferta nueva <span>14</span></button><button type="button" class="chip m-ok" data-m="ok">Bajada real <span>5</span></button><button type="button" class="chip m-hist" data-m="hist">Mínimo histórico <span>7</span></button><button type="button" class="chip m-cc" data-m="cc">💰 Creator Connections <span>9</span></button><button type="button" class="chip m-rep" data-m="rep">3+ días en oferta <span>56</span></button><button type="button" class="chip m-masvendido" data-m="masvendido">Top ventas <span>11</span></button><button type="button" class="chip m-vendidos" data-m="vendidos">🛒 Comprados el mes pasado <span>67</span></button></div>
+  <div class="chips"><button type="button" class="chip m-nueva" data-m="nueva">Oferta nueva <span>11</span></button><button type="button" class="chip m-ok" data-m="ok">Bajada real <span>11</span></button><button type="button" class="chip m-hist" data-m="hist">Mínimo histórico <span>14</span></button><button type="button" class="chip m-cc" data-m="cc">💰 Creator Connections <span>3</span></button><button type="button" class="chip m-rep" data-m="rep">3+ días en oferta <span>56</span></button><button type="button" class="chip m-masvendido" data-m="masvendido">Top ventas <span>7</span></button><button type="button" class="chip m-vendidos" data-m="vendidos">🛒 Comprados el mes pasado <span>62</span></button></div>
 </header>
 <main id="lista">
-<article class="card" data-dto="64" data-epc="0" data-precio="201.29" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📱 Móvil" data-marca="" data-marcas=" tallanormal "
-         data-asin="B0D7JLG8G7" data-texto="motorola moto g84 5g (pantalla fhd+ de 6,5 pulgadas, cámara dual de 50 mp, 12/256 gb, 5000 mah, android 13) azul medianoche, incluye funda y adaptador (renovado) b0d7jlg8g7 informatica">
-  <label class="pick"><input type="checkbox" value="B0D7JLG8G7" data-desc="Motorola Moto G84 5G (pantalla FHD+ de… · 201,29 € · -64%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0D7JLG8G7?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-64%</span>
-    <img src="https://m.media-amazon.com/images/I/416rsrUmVEL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0D7JLG8G7?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Motorola Moto G84 5G (pantalla FHD+ de 6,5 pulgadas, cámara dual de 50 MP, 12/256 GB, 5000 mAh, Android 13) azul medianoche, incluye funda y adaptador (renovado)</a>
-    <div class="precio"><b>201,29 €</b> <s>565,00 €</s></div>
-    
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Informatica · <code>B0D7JLG8G7</code></div>
-  </div>
-</article>
 <article class="card" data-dto="55" data-epc="0" data-precio="135.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="⌚ Smartwatch" data-marca="" data-marcas=" hist ok rep tallanormal "
          data-asin="B0D2XYXCVW" data-texto="samsung r935 galaxy watch 6 bt/lte 40mm graphite (reacondicionado) b0d2xyxcvw informatica">
@@ -231,15 +216,30 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0D6WD2QSQ</code></div>
   </div>
 </article>
-<article class="card" data-dto="38" data-epc="0" data-precio="123.63" data-val="0" data-opi="0" data-vend="300" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+<article class="card" data-dto="38" data-epc="0" data-precio="1059.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="📱 Móvil" data-marca="" data-marcas=" hist ok rep tallanormal "
+         data-asin="B0FP5P2M3D" data-texto="honor magic v5 5g, el arte del plegado en solo 9mm, batería de 5820mah, 16gb+512gb, snapdragon® 8 elite, el poder de gemini ai, cámara ia honor falcon, dual sim, android 15, dawn gold b0fp5p2m3d informatica">
+  <label class="pick"><input type="checkbox" value="B0FP5P2M3D" data-desc="Honor Magic V5 5G, El Arte del Plegado… · 1.059,00 € · -38%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0FP5P2M3D?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-38%</span>
+    <img src="https://m.media-amazon.com/images/I/41MVukWX8YL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0FP5P2M3D?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Honor Magic V5 5G, El Arte del Plegado en Solo 9mm, Batería de 5820mAh, 16GB+512GB, Snapdragon® 8 Elite, El Poder de Gemini AI, Cámara IA Honor Falcon, Dual SIM, Android 15, Dawn Gold</a>
+    <div class="precio"><b>1.059,00 €</b> <s>1.699,00 €</s></div>
+    
+    
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio recomendado</span><span class="tag ok">Bajada real: -25% vs mín. 30 días (1404,13 €)</span><span class="tag rep">🔁 3+ días en oferta</span></div>
+    <div class="pie">Informatica · <code>B0FP5P2M3D</code></div>
+  </div>
+</article>
+<article class="card" data-dto="37" data-epc="0" data-precio="126.51" data-val="0" data-opi="0" data-vend="300" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="🖨️ Impresora" data-marca="" data-marcas=" rep tallanormal vendidos "
          data-asin="B0FB3YQKVJ" data-texto="brother dcpj1360dw, multifunción tinta color, 16 ppm, impresión dúplex | pantalla de 4,5 cm, adf de 20 hojas, cartucho de papel de 150 hojas, wifi y usb b0fb3yqkvj informatica">
-  <label class="pick"><input type="checkbox" value="B0FB3YQKVJ" data-desc="Brother DCPJ1360DW, Multifunción Tinta… · 123,63 € · -38%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0FB3YQKVJ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-38%</span>
+  <label class="pick"><input type="checkbox" value="B0FB3YQKVJ" data-desc="Brother DCPJ1360DW, Multifunción Tinta… · 126,51 € · -37%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0FB3YQKVJ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-37%</span>
     <img src="https://m.media-amazon.com/images/I/41x5C7ExF6L._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
   <div class="info">
     <a class="titulo" href="https://www.amazon.es/dp/B0FB3YQKVJ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Brother DCPJ1360DW, Multifunción Tinta Color, 16 ppm, impresión dúplex | Pantalla de 4,5 cm, ADF de 20 hojas, cartucho de papel de 150 hojas, WiFi y USB</a>
-    <div class="precio"><b>123,63 €</b> <s>200,00 €</s></div>
+    <div class="precio"><b>126,51 €</b> <s>200,00 €</s></div>
     <div class="resenas"><span class="vendidos">🛒 300+ comprados el mes pasado</span></div>
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
@@ -259,6 +259,21 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
     <div class="pie">Moviles · <code>B09BW29FJS</code></div>
+  </div>
+</article>
+<article class="card" data-dto="36" data-epc="0" data-precio="76.74" data-val="4.9" data-opi="58" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="📶 Router" data-marca="" data-marcas=" hist tallanormal "
+         data-asin="B0GJ84DBJW" data-texto="cudy router wi-fi industrial 4g lte cat 4 n150, rs232/485, e/s, ir02 | caja metálica ip30 con un rango de temperatura de funcionamiento de -40 a 75 °c y protección emc de nivel 3 (6 kv por contact b0gj84dbjw informatica">
+  <label class="pick"><input type="checkbox" value="B0GJ84DBJW" data-desc="Cudy Router Wi-Fi industrial 4G LTE Cat… · 76,74 € · -36%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0GJ84DBJW?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-36%</span>
+    <img src="https://m.media-amazon.com/images/I/51+-48vW5UL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0GJ84DBJW?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Cudy Router Wi-Fi industrial 4G LTE Cat 4 N150, RS232/485, E/S, IR02 | Caja metálica IP30 con un rango de temperatura de funcionamiento de -40 a 75 °C y protección EMC de nivel 3 (6 kV por contact</a>
+    <div class="precio"><b>76,74 €</b> <s>119,90 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★★</span> 4,9 (58)</div>
+    
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio mediano</span><span class="tag ">-5% vs mín. 30 días (80,78 €)</span></div>
+    <div class="pie">Informatica · <code>B0GJ84DBJW</code></div>
   </div>
 </article>
 <article class="card" data-dto="36" data-epc="0" data-precio="199.9" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -292,7 +307,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
   </div>
 </article>
 <article class="card" data-dto="35" data-epc="0" data-precio="29.99" data-val="0" data-opi="0" data-vend="2000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="🔋 Powerbank" data-marca="" data-marcas=" cc tallanormal vendidos "
+         data-cat="🔋 Powerbank" data-marca="" data-marcas=" tallanormal vendidos "
          data-asin="B0DSZKKJTK" data-texto="anker zolo power bank con cable usb c integrado (45w, 20000mah, 2 cables) | para iphone 18 pro max/17/16/15/14/13, macbook, galaxy e ipad b0dszkkjtk informatica">
   <label class="pick"><input type="checkbox" value="B0DSZKKJTK" data-desc="Anker Zolo Power Bank con Cable USB C I… · 29,99 € · -35%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B0DSZKKJTK?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-35%</span>
@@ -302,7 +317,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="precio"><b>29,99 €</b> <s>45,99 €</s></div>
     <div class="resenas"><span class="vendidos">🛒 2.000+ comprados el mes pasado</span></div>
     
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,05 €</span></div>
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
     <div class="pie">Informatica · <code>B0DSZKKJTK</code></div>
   </div>
 </article>
@@ -322,7 +337,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
   </div>
 </article>
 <article class="card" data-dto="34" data-epc="0" data-precio="548.28" data-val="0" data-opi="0" data-vend="300" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📺 TV" data-marca="" data-marcas=" cc rep tallanormal vendidos "
+         data-cat="📺 TV" data-marca="" data-marcas=" rep tallanormal vendidos "
          data-asin="B0GVDVBZT8" data-texto="lg 55qned82b6b - smart tv qned evo ai 55&quot; 4k sin reflejos 94%, 2026 | qned evo miniled, smart tv, webos 26, procesador α8 ai gen3, vrr 144hz, hdr10 y dolby digital plus, negro b0gvdvbzt8 informatica">
   <label class="pick"><input type="checkbox" value="B0GVDVBZT8" data-desc="LG 55QNED82B6B - Smart TV QNED EVO AI 5… · 548,28 € · -34%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B0GVDVBZT8?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-34%</span>
@@ -332,7 +347,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="precio"><b>548,28 €</b> <s>829,00 €</s></div>
     <div class="resenas"><span class="vendidos">🛒 300+ comprados el mes pasado</span></div>
     
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,29 €</span></div>
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
     <div class="pie">Informatica · <code>B0GVDVBZT8</code></div>
   </div>
 </article>
@@ -347,7 +362,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="precio"><b>99,99 €</b> <s>149,99 €</s></div>
     
     
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,80 €</span></div>
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,54 €</span></div>
     <div class="pie">Informatica · <code>B0F3TBWXTC</code></div>
   </div>
 </article>
@@ -381,24 +396,9 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0GJS98B1Q</code></div>
   </div>
 </article>
-<article class="card" data-dto="33" data-epc="0" data-precio="299.99" data-val="0" data-opi="0" data-vend="400" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="🎧 Auriculares" data-marca="" data-marcas=" hist rep tallanormal vendidos "
-         data-asin="B0FDKR293G" data-texto="bose quietcomfort ultra bluetooth (2.ª generación) auriculares de diadema inalámbricos con audio espacial, cancelación de ruido con micrófono, hasta 30 horas de reproducción, negro b0fdkr293g informatica">
-  <label class="pick"><input type="checkbox" value="B0FDKR293G" data-desc="Bose QuietComfort Ultra Bluetooth (2.ª… · 299,99 € · -33%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0FDKR293G?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-33%</span>
-    <img src="https://m.media-amazon.com/images/I/317BZK6ynRL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0FDKR293G?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Bose QuietComfort Ultra Bluetooth (2.ª generación) Auriculares de Diadema inalámbricos con Audio Espacial, cancelación de Ruido con micrófono, hasta 30 Horas de reproducción, Negro</a>
-    <div class="precio"><b>299,99 €</b> <s>449,95 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 400+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
-    <div class="pie">Informatica · <code>B0FDKR293G</code></div>
-  </div>
-</article>
-<article class="card" data-dto="33" data-epc="0" data-precio="369.99" data-val="0" data-opi="0" data-vend="1000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Moviles"
+<article class="card" data-dto="33" data-epc="0" data-precio="369.99" data-val="0" data-opi="0" data-vend="1000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="📱 Móvil" data-marca="" data-marcas=" tallanormal vendidos "
-         data-asin="B0H4H89QXV" data-texto="redmi note 17 pro 5g, smartphone 8+512gb, negro, batería de 8340mah | cámara ois de 50 mp, carga de 67 w, snapdragon® 6s gen 4, pantalla flagship de 3500 nits, hyperai b0h4h89qxv moviles">
+         data-asin="B0H4H89QXV" data-texto="redmi note 17 pro 5g, smartphone 8+512gb, negro, batería de 8340mah | cámara ois de 50 mp, carga de 67 w, snapdragon® 6s gen 4, pantalla flagship de 3500 nits, hyperai b0h4h89qxv informatica">
   <label class="pick"><input type="checkbox" value="B0H4H89QXV" data-desc="REDMI Note 17 Pro 5G, Smartphone 8+512G… · 369,99 € · -33%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B0H4H89QXV?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-33%</span>
     <img src="https://m.media-amazon.com/images/I/41AyjXDEy3L._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
@@ -408,7 +408,22 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="resenas"><span class="vendidos">🛒 1.000+ comprados el mes pasado</span></div>
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Moviles · <code>B0H4H89QXV</code></div>
+    <div class="pie">Informatica · <code>B0H4H89QXV</code></div>
+  </div>
+</article>
+<article class="card" data-dto="30" data-epc="0" data-precio="56.06" data-val="4.5" data-opi="5043" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Auriculares | Powerbanks (accesorios móvil)"
+         data-cat="🔋 Powerbank" data-marca="" data-marcas=" tallanormal vendidos "
+         data-asin="B0CXHNGDC1" data-texto="ugreen nexode pro 130w power bank 20000mah batería externa usb c pd 100w | carga rápida, 3 puertos 2c1a, pantalla tft, cargador portátil pc, compatible con iphone 18 17 16 pro max plus galaxy s26 s25 b0cxhngdc1 auriculares · powerbanks (accesorios móvil)">
+  <label class="pick"><input type="checkbox" value="B0CXHNGDC1" data-desc="UGREEN Nexode Pro 130W Power Bank 20000… · 56,06 € · -30%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0CXHNGDC1?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-30%</span>
+    <img src="https://m.media-amazon.com/images/I/517mji2KCYL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0CXHNGDC1?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">UGREEN Nexode Pro 130W Power Bank 20000mAh Batería Externa USB C PD 100W | Carga Rápida, 3 Puertos 2C1A, Pantalla TFT, Cargador Portátil PC, Compatible con iPhone 18 17 16 Pro Max Plus Galaxy S26 S25</a>
+    <div class="precio"><b>56,06 €</b> <s>79,99 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★★</span> 4,5 (5.043) · <span class="vendidos">🛒 50+ comprados el mes pasado</span></div>
+    
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag ">-5% vs mín. 30 días (59,01 €)</span></div>
+    <div class="pie">Auriculares · Powerbanks (accesorios móvil) · <code>B0CXHNGDC1</code></div>
   </div>
 </article>
 <article class="card" data-dto="30" data-epc="0" data-precio="90.97" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -439,36 +454,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
     <div class="pie">Informatica · <code>B0GSCPTKPT</code></div>
-  </div>
-</article>
-<article class="card" data-dto="30" data-epc="0" data-precio="139.98" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="🎧 Auriculares" data-marca="" data-marcas=" tallanormal vendidos "
-         data-asin="B0D8BZDPXB" data-texto="bose quietcomfort earbuds true wireless, auriculares con bluetooth con cancelación de ruido activa y micrófono, tecnología deep bass y clasificación ipx4, hasta 8,5 horas de autonomía, negro b0d8bzdpxb informatica">
-  <label class="pick"><input type="checkbox" value="B0D8BZDPXB" data-desc="Bose QuietComfort Earbuds True Wireless… · 139,98 € · -30%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0D8BZDPXB?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-30%</span>
-    <img src="https://m.media-amazon.com/images/I/31TLoKO0uEL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0D8BZDPXB?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Bose QuietComfort Earbuds True Wireless, Auriculares con Bluetooth con cancelación de Ruido Activa y micrófono, Tecnología Deep Bass y clasificación IPX4, hasta 8,5 Horas de autonomía, Negro</a>
-    <div class="precio"><b>139,98 €</b> <s>199,95 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 200+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Informatica · <code>B0D8BZDPXB</code></div>
-  </div>
-</article>
-<article class="card" data-dto="30" data-epc="0" data-precio="209.99" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" min90 tallanormal vendidos "
-         data-asin="B0F38FCHD2" data-texto="garmin vívoactive 6, smartwatch con gps, blanco | pantalla amoled, salud, movilidad, sueño avanzado y hasta 11 días de batería b0f38fchd2 informatica">
-  <label class="pick"><input type="checkbox" value="B0F38FCHD2" data-desc="Garmin Vívoactive 6, Smartwatch con GPS… · 209,99 € · -30%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0F38FCHD2?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-30%</span>
-    <img src="https://m.media-amazon.com/images/I/31JRb8Q5FDL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0F38FCHD2?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Garmin Vívoactive 6, Smartwatch con GPS, Blanco | Pantalla AMOLED, salud, movilidad, sueño avanzado y hasta 11 días de batería</a>
-    <div class="precio"><b>209,99 €</b> <s>299,99 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 200+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio recomendado</span><span class="tag ">-3% vs mín. 30 días (215,99 €)</span></div>
-    <div class="pie">Informatica · <code>B0F38FCHD2</code></div>
   </div>
 </article>
 <article class="card" data-dto="30" data-epc="0" data-precio="349.99" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -516,6 +501,36 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0GYQ2Y1P9</code></div>
   </div>
 </article>
+<article class="card" data-dto="27" data-epc="0" data-precio="329.0" data-val="0" data-opi="0" data-vend="400" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="🎧 Auriculares" data-marca="" data-marcas=" rep tallanormal vendidos "
+         data-asin="B0FDKR293G" data-texto="bose quietcomfort ultra bluetooth (2.ª generación) auriculares de diadema inalámbricos con audio espacial, cancelación de ruido con micrófono, hasta 30 horas de reproducción, negro b0fdkr293g informatica">
+  <label class="pick"><input type="checkbox" value="B0FDKR293G" data-desc="Bose QuietComfort Ultra Bluetooth (2.ª… · 329,00 € · -27%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0FDKR293G?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-27%</span>
+    <img src="https://m.media-amazon.com/images/I/317BZK6ynRL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0FDKR293G?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Bose QuietComfort Ultra Bluetooth (2.ª generación) Auriculares de Diadema inalámbricos con Audio Espacial, cancelación de Ruido con micrófono, hasta 30 Horas de reproducción, Negro</a>
+    <div class="precio"><b>329,00 €</b> <s>449,95 €</s></div>
+    <div class="resenas"><span class="vendidos">🛒 400+ comprados el mes pasado</span></div>
+    
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
+    <div class="pie">Informatica · <code>B0FDKR293G</code></div>
+  </div>
+</article>
+<article class="card" data-dto="26" data-epc="0" data-precio="88.97" data-val="4.4" data-opi="100" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="🖥️ Monitor" data-marca="" data-marcas=" hist tallanormal "
+         data-asin="B0FG7QK4TP" data-texto="arzopa [ganador del red dot 2026] monitor portátil 16.1&quot; fhd 1080p ips 100% srgb, usb-c y mini hdmi, soporte ajustable, para portátil, pc, mac, ps5 y xbox - z1c gris b0fg7qk4tp informatica">
+  <label class="pick"><input type="checkbox" value="B0FG7QK4TP" data-desc="ARZOPA [Ganador del Red Dot 2026] Monit… · 88,97 € · -26%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0FG7QK4TP?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-26%</span>
+    <img src="https://m.media-amazon.com/images/I/717f3M0FmgL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0FG7QK4TP?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">ARZOPA [Ganador del Red Dot 2026] Monitor Portátil 16.1&quot; FHD 1080P IPS 100% sRGB, USB-C y Mini HDMI, Soporte Ajustable, para Portátil, PC, Mac, PS5 y Xbox - Z1C Gris</a>
+    <div class="precio"><b>88,97 €</b> <s>119,99 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★☆</span> 4,4 (100)</div>
+    
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio recomendado</span><span class="tag ">-6% vs mín. 30 días (94,99 €)</span></div>
+    <div class="pie">Informatica · <code>B0FG7QK4TP</code></div>
+  </div>
+</article>
 <article class="card" data-dto="26" data-epc="0" data-precio="119.98" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="🖥️ Monitor" data-marca="" data-marcas=" rep tallanormal "
          data-asin="B0HRJT6DSR" data-texto="baseus spacemate 11 en 1 docking station 3 monitores+baseus cable hdmi 4k 2m b0hrjt6dsr informatica">
@@ -529,21 +544,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
     <div class="pie">Informatica · <code>B0HRJT6DSR</code></div>
-  </div>
-</article>
-<article class="card" data-dto="26" data-epc="0" data-precio="220.99" data-val="0" data-opi="0" data-vend="300" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" min90 nueva tallanormal vendidos "
-         data-asin="B0F38GK1QZ" data-texto="garmin vívoactive 6, smartwatch con gps, negro | pantalla amoled, salud, movilidad, sueño avanzado y hasta 11 días de batería b0f38gk1qz informatica">
-  <label class="pick"><input type="checkbox" value="B0F38GK1QZ" data-desc="Garmin Vívoactive 6, Smartwatch con GPS… · 220,99 € · -26%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0F38GK1QZ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-26%</span>
-    <img src="https://m.media-amazon.com/images/I/41GHxfKs3TL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0F38GK1QZ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Garmin Vívoactive 6, Smartwatch con GPS, Negro | Pantalla AMOLED, salud, movilidad, sueño avanzado y hasta 11 días de batería</a>
-    <div class="precio"><b>220,99 €</b> <s>299,99 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 300+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
-    <div class="pie">Informatica · <code>B0F38GK1QZ</code></div>
   </div>
 </article>
 <article class="card" data-dto="26" data-epc="0" data-precio="367.78" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -561,21 +561,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0GM1RDY9Z</code></div>
   </div>
 </article>
-<article class="card" data-dto="26" data-epc="0" data-precio="685.0" data-val="0" data-opi="0" data-vend="100" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📺 TV" data-marca="" data-marcas=" cc tallanormal vendidos "
-         data-asin="B0GVSHW14M" data-texto="tcl 55c7l 55 pulgadas sqd-mini led 4k hdr10+ smart tv, 2.700 nits | 800 zonas de atenuación, dolby vision iq &amp; atmos, audio by bang &amp; olufsen, game master, 144hz vrr, apple airplay 2 b0gvshw14m informatica">
-  <label class="pick"><input type="checkbox" value="B0GVSHW14M" data-desc="TCL 55C7L 55 Pulgadas SQD-Mini LED 4K H… · 685,00 € · -26%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0GVSHW14M?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-26%</span>
-    <img src="https://m.media-amazon.com/images/I/41JT23hUUCL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0GVSHW14M?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">TCL 55C7L 55 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 2.700 Nits | 800 Zonas de Atenuación, Dolby Vision IQ &amp; Atmos, Audio by Bang &amp; Olufsen, Game Master, 144Hz VRR, Apple AirPlay 2</a>
-    <div class="precio"><b>685,00 €</b> <s>929,00 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 100+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,20 €</span></div>
-    <div class="pie">Informatica · <code>B0GVSHW14M</code></div>
-  </div>
-</article>
 <article class="card" data-dto="26" data-epc="0" data-precio="885.0" data-val="0" data-opi="0" data-vend="100" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="📺 TV" data-marca="" data-marcas=" cc rep tallanormal vendidos "
          data-asin="B0GVSMZR1J" data-texto="tcl 65c7l 65 pulgadas sqd-mini led 4k hdr10+ smart tv, 3.000 nits | 1.152 zonas de atenuación, dolby vision iq &amp; atmos, audio by bang &amp; olufsen, game master, 144hz vrr, apple airplay 2 b0gvsmzr1j informatica">
@@ -587,7 +572,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="precio"><b>885,00 €</b> <s>1.199,00 €</s></div>
     <div class="resenas"><span class="vendidos">🛒 100+ comprados el mes pasado</span></div>
     
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag ">-7% vs mín. 30 días (949,00 €)</span><span class="tag rep">🔁 3+ días en oferta</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,18 €</span></div>
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag ">-7% vs mín. 30 días (949,00 €)</span><span class="tag rep">🔁 3+ días en oferta</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,20 €</span></div>
     <div class="pie">Informatica · <code>B0GVSMZR1J</code></div>
   </div>
 </article>
@@ -651,21 +636,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0HB9P73HV</code></div>
   </div>
 </article>
-<article class="card" data-dto="24" data-epc="0" data-precio="166.96" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="🖥️ Monitor" data-marca="" data-marcas=" masvendido tallanormal vendidos "
-         data-asin="B0FWCJYML5" data-texto="lg monitor gaming ultragear 27g610a-b - 27&#x27;&#x27;, ips, morado | qhd(2560 x 1440), 200 hz, 1 ms, freesync premium, ajuste altura, panel ips, displayhdr 400, black stabilizer b0fwcjyml5 informatica">
-  <label class="pick"><input type="checkbox" value="B0FWCJYML5" data-desc="LG Monitor Gaming Ultragear 27G610A-B -… · 166,96 € · -24%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0FWCJYML5?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-24%</span>
-    <img src="https://m.media-amazon.com/images/I/413OqGQkgpL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0FWCJYML5?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">LG Monitor Gaming Ultragear 27G610A-B - 27&#x27;&#x27;, IPS, Morado | QHD(2560 x 1440), 200 Hz, 1 ms, FreeSync Premium, AJUSTE ALTURA, Panel IPS, DisplayHDR 400, Black Stabilizer</a>
-    <div class="precio"><b>166,96 €</b> <s>219,00 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 200+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag masvendido">🏆 Nº 13 más vendido en Informática</span><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Informatica · <code>B0FWCJYML5</code></div>
-  </div>
-</article>
 <article class="card" data-dto="24" data-epc="0" data-precio="249.15" data-val="0" data-opi="0" data-vend="1000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="📲 Tablet" data-marca="" data-marcas=" masvendido rep tallanormal vendidos "
          data-asin="B0G14W2ZWW" data-texto="samsung galaxy tab a11+ 128gb, tableta con ia, pantalla de 11&quot; con 90 hz, 6gb de memoria, altavoces cuádruples dolby, garantía del fabricante 3 años + 1 año extra, gris (versión española) b0g14w2zww informatica">
@@ -679,6 +649,21 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag masvendido">🏆 Nº 3 más vendido en Informática</span><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
     <div class="pie">Informatica · <code>B0G14W2ZWW</code></div>
+  </div>
+</article>
+<article class="card" data-dto="24" data-epc="0" data-precio="399.0" data-val="4.0" data-opi="73" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica | Subdepartamentos"
+         data-cat="📶 Router" data-marca="" data-marcas=" hist ok tallanormal "
+         data-asin="B0CVRTS362" data-texto="tp-link archer ge800 - router gaming wifi 7, tribanda, puertos multigigabit | diseño fiable y compacto. fácil de configurar. alta compatibilidad. rendimiento estable. b0cvrts362 informatica · subdepartamentos">
+  <label class="pick"><input type="checkbox" value="B0CVRTS362" data-desc="TP-Link ARCHER GE800 - Router gaming Wi… · 399,00 € · -24%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0CVRTS362?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-24%</span>
+    <img src="https://m.media-amazon.com/images/I/712gkrXr2cL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0CVRTS362?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">TP-Link ARCHER GE800 - Router gaming WiFi 7, tribanda, puertos multigigabit | Diseño Fiable y Compacto. Fácil de Configurar. Alta Compatibilidad. Rendimiento Estable.</a>
+    <div class="precio"><b>399,00 €</b> <s>522,49 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★☆</span> 4,0 (73)</div>
+    
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio mediano</span><span class="tag ok">Bajada real: -23% vs mín. 30 días (519,99 €)</span></div>
+    <div class="pie">Informatica · Subdepartamentos · <code>B0CVRTS362</code></div>
   </div>
 </article>
 <article class="card" data-dto="23" data-epc="0" data-precio="99.9" data-val="0" data-opi="0" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -696,19 +681,19 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0FDLD34V5</code></div>
   </div>
 </article>
-<article class="card" data-dto="23" data-epc="0" data-precio="343.99" data-val="0" data-opi="0" data-vend="500" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📺 TV" data-marca="" data-marcas=" cc masvendido tallanormal vendidos "
-         data-asin="B0F8QFPB14" data-texto="tcl 55t69c 55 pulgadas qled 4k hdr10+ smart tv, google tv, dolby atmos | game master, dolby vision, motion clarity, google assistant, compatible con alexa b0f8qfpb14 informatica">
-  <label class="pick"><input type="checkbox" value="B0F8QFPB14" data-desc="TCL 55T69C 55 Pulgadas QLED 4K HDR10+ S… · 343,99 € · -23%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0F8QFPB14?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-23%</span>
-    <img src="https://m.media-amazon.com/images/I/41uvYPcWBfL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+<article class="card" data-dto="23" data-epc="0" data-precio="199.99" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="📱 Móvil" data-marca="" data-marcas=" tallanormal vendidos "
+         data-asin="B0H7156BS8" data-texto="redmi 17 5g, smartphone 4+128gb, negro, batería de 7500mah, carga de 45 w | snapdragon® 4 gen 5 con 5g, corning® gorilla® glass 7i, pantalla inmersiva de 6,9&quot;, cámara dual ai de 50 mp b0h7156bs8 informatica">
+  <label class="pick"><input type="checkbox" value="B0H7156BS8" data-desc="REDMI 17 5G, Smartphone 4+128GB, Negro,… · 199,99 € · -23%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0H7156BS8?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-23%</span>
+    <img src="https://m.media-amazon.com/images/I/41DtKQUfkAL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
   <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0F8QFPB14?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">TCL 55T69C 55 Pulgadas QLED 4K HDR10+ Smart TV, Google TV, Dolby Atmos | Game Master, Dolby Vision, Motion Clarity, Google Assistant, Compatible con Alexa</a>
-    <div class="precio"><b>343,99 €</b> <s>449,00 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 500+ comprados el mes pasado</span></div>
+    <a class="titulo" href="https://www.amazon.es/dp/B0H7156BS8?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">REDMI 17 5G, Smartphone 4+128GB, Negro, batería de 7500mAh, carga de 45 W | Snapdragon® 4 Gen 5 con 5G, Corning® Gorilla® Glass 7i, pantalla inmersiva de 6,9&quot;, cámara dual AI de 50 MP</a>
+    <div class="precio"><b>199,99 €</b> <s>259,90 €</s></div>
+    <div class="resenas"><span class="vendidos">🛒 200+ comprados el mes pasado</span></div>
     
-    <div class="tags"><span class="tag masvendido">🏆 Nº 44 más vendido en Electrónica</span><span class="tag ">Antes = precio recomendado</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,23 €</span></div>
-    <div class="pie">Informatica · <code>B0F8QFPB14</code></div>
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
+    <div class="pie">Informatica · <code>B0H7156BS8</code></div>
   </div>
 </article>
 <article class="card" data-dto="23" data-epc="0" data-precio="815.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -756,6 +741,36 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0GDQRNTF3</code></div>
   </div>
 </article>
+<article class="card" data-dto="22" data-epc="0" data-precio="43.69" data-val="4.5" data-opi="149" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Powerbanks (accesorios móvil)"
+         data-cat="🔋 Powerbank" data-marca="" data-marcas=" hist tallanormal "
+         data-asin="B0FQVTHSC3" data-texto="cuktech powerbank 15000mah (3s1p) 100w, batería externa con carga rápida, cargador portátil con pantalla, compatible con ipad, iphone 16/15 plus pro max, galaxy s24 s23 ultra b0fqvthsc3 powerbanks (accesorios móvil)">
+  <label class="pick"><input type="checkbox" value="B0FQVTHSC3" data-desc="CUKTECH Powerbank 15000mAh (3S1P) 100W,… · 43,69 € · -22%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0FQVTHSC3?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-22%</span>
+    <img src="https://m.media-amazon.com/images/I/6126Fel-d0L._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0FQVTHSC3?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">CUKTECH Powerbank 15000mAh (3S1P) 100W, batería externa con carga rápida, cargador portátil con pantalla, compatible con iPad, iPhone 16/15 Plus Pro Max, Galaxy S24 S23 Ultra</a>
+    <div class="precio"><b>43,69 €</b> <s>55,99 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★★</span> 4,5 (149)</div>
+    
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio mediano</span><span class="tag ">-5% vs mín. 30 días (45,99 €)</span></div>
+    <div class="pie">Powerbanks (accesorios móvil) · <code>B0FQVTHSC3</code></div>
+  </div>
+</article>
+<article class="card" data-dto="22" data-epc="0" data-precio="103.55" data-val="4.4" data-opi="66" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="🖥️ Monitor" data-marca="" data-marcas=" hist nueva tallanormal "
+         data-asin="B0GXFCSXCF" data-texto="teamgee 14&quot; monitor portátil, 1080p fhd monitor de pantalla portatil, hdmi/usb-a/type-c plug and play for wins/mac/dex/chrome para pc 13&quot;-17&quot; b0gxfcsxcf informatica">
+  <label class="pick"><input type="checkbox" value="B0GXFCSXCF" data-desc="Teamgee 14&quot; Monitor Portátil, 1080P FHD… · 103,55 € · -22%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0GXFCSXCF?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-22%</span>
+    <img src="https://m.media-amazon.com/images/I/71q32r2o+iL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0GXFCSXCF?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Teamgee 14&quot; Monitor Portátil, 1080P FHD Monitor de Pantalla Portatil, HDMI/USB-A/Type-C Plug and Play for Wins/Mac/Dex/Chrome para PC 13&quot;-17&quot;</a>
+    <div class="precio"><b>103,55 €</b> <s>132,99 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★☆</span> 4,4 (66)</div>
+    
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio mediano</span><span class="tag ">-5% vs mín. 30 días (109,00 €)</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
+    <div class="pie">Informatica · <code>B0GXFCSXCF</code></div>
+  </div>
+</article>
 <article class="card" data-dto="22" data-epc="0" data-precio="132.99" data-val="0" data-opi="0" data-vend="2000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="⌚ Smartwatch" data-marca="" data-marcas=" rep tallanormal vendidos "
          data-asin="B0G1ZGK7MV" data-texto="amazfit active max reloj inteligente 48mm, batería 25 días, nfc, gps, mapas | pantalla amoled 1.5&quot;,170+ deportes, resistente al agua, ritmo cardíaco y sueño, smartwatch para android iphone b0g1zgk7mv informatica">
@@ -771,6 +786,21 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0G1ZGK7MV</code></div>
   </div>
 </article>
+<article class="card" data-dto="22" data-epc="0" data-precio="349.99" data-val="0" data-opi="0" data-vend="300" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="📱 Móvil" data-marca="" data-marcas=" tallanormal vendidos "
+         data-asin="B0H6XYBPZC" data-texto="poco x8, smartphone 12g+256gb, negro, batería de 8340mah, carga de 67 w | pantalla amoled de 6,83&quot; 1,5k con protección ocular, snapdragon® 6s gen 4, cámara ois de 50 mp, 3500 nits, hyperos 3 b0h6xybpzc informatica">
+  <label class="pick"><input type="checkbox" value="B0H6XYBPZC" data-desc="POCO X8, Smartphone 12G+256GB, Negro, b… · 349,99 € · -22%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0H6XYBPZC?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-22%</span>
+    <img src="https://m.media-amazon.com/images/I/41UozLpH-LL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0H6XYBPZC?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">POCO X8, Smartphone 12G+256GB, Negro, batería de 8340mAh, carga de 67 W | Pantalla AMOLED de 6,83&quot; 1,5K con protección ocular, Snapdragon® 6s Gen 4, cámara OIS de 50 MP, 3500 nits, HyperOS 3</a>
+    <div class="precio"><b>349,99 €</b> <s>449,90 €</s></div>
+    <div class="resenas"><span class="vendidos">🛒 300+ comprados el mes pasado</span></div>
+    
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
+    <div class="pie">Informatica · <code>B0H6XYBPZC</code></div>
+  </div>
+</article>
 <article class="card" data-dto="21" data-epc="0" data-precio="85.9" data-val="0" data-opi="0" data-vend="100" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="🔊 Altavoz" data-marca="" data-marcas=" rep tallanormal vendidos "
          data-asin="B0D7ZVFSPW" data-texto="hisense hs2000 - barra de sonido 2.1, 240w, dolby digital plus, ez play | subwoofer incorporado, dolby digital plus, dts virtual:x, modo tv b0d7zvfspw informatica">
@@ -784,6 +814,21 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
     <div class="pie">Informatica · <code>B0D7ZVFSPW</code></div>
+  </div>
+</article>
+<article class="card" data-dto="21" data-epc="0" data-precio="198.22" data-val="0" data-opi="0" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="📲 Tablet" data-marca="" data-marcas=" rep tallanormal vendidos "
+         data-asin="B0GLP51TG7" data-texto="tcl tab a1 plus tablet android 12,2&quot; 2.4k 120hz, 6gb+128gb | procesador 4 nm, batería 8000 mah, diseño unibody metálico, google gemini b0glp51tg7 informatica">
+  <label class="pick"><input type="checkbox" value="B0GLP51TG7" data-desc="TCL Tab A1 Plus Tablet Android 12,2&quot; 2.… · 198,22 € · -21%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0GLP51TG7?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-21%</span>
+    <img src="https://m.media-amazon.com/images/I/41sfqxGW74L._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0GLP51TG7?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">TCL Tab A1 Plus Tablet Android 12,2&quot; 2.4K 120Hz, 6GB+128GB | Procesador 4 NM, Batería 8000 mAh, Diseño Unibody Metálico, Google Gemini</a>
+    <div class="precio"><b>198,22 €</b> <s>249,99 €</s></div>
+    <div class="resenas"><span class="vendidos">🛒 50+ comprados el mes pasado</span></div>
+    
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
+    <div class="pie">Informatica · <code>B0GLP51TG7</code></div>
   </div>
 </article>
 <article class="card" data-dto="21" data-epc="0" data-precio="221.99" data-val="0" data-opi="0" data-vend="100" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Moviles"
@@ -802,7 +847,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
   </div>
 </article>
 <article class="card" data-dto="20" data-epc="0" data-precio="39.99" data-val="0" data-opi="0" data-vend="2000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="🔋 Powerbank" data-marca="" data-marcas=" nueva tallanormal vendidos "
+         data-cat="🔋 Powerbank" data-marca="" data-marcas=" tallanormal vendidos "
          data-asin="B0CXDXP8VR" data-texto="anker power bank 20.000 mah 87 w con cable usb c integrado | 2 usb c y usb a, para macbook, iphone serie 18 pro max 17 16 15 14, samsung y switch b0cxdxp8vr informatica">
   <label class="pick"><input type="checkbox" value="B0CXDXP8VR" data-desc="Anker Power bank 20.000 mAh 87 W con ca… · 39,99 € · -20%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B0CXDXP8VR?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-20%</span>
@@ -812,12 +857,12 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="precio"><b>39,99 €</b> <s>49,99 €</s></div>
     <div class="resenas"><span class="vendidos">🛒 2.000+ comprados el mes pasado</span></div>
     
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
     <div class="pie">Informatica · <code>B0CXDXP8VR</code></div>
   </div>
 </article>
 <article class="card" data-dto="20" data-epc="0" data-precio="79.99" data-val="0" data-opi="0" data-vend="1000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="🔋 Powerbank" data-marca="" data-marcas=" cc tallanormal vendidos "
+         data-cat="🔋 Powerbank" data-marca="" data-marcas=" tallanormal vendidos "
          data-asin="B0DCBB2YTR" data-texto="anker zolo power bank 25.000mah 165w con tres puertos usb c | apto para avión, cables integrados y retráctiles, para iphone 18 pro max/17/16/15 y macbook b0dcbb2ytr informatica">
   <label class="pick"><input type="checkbox" value="B0DCBB2YTR" data-desc="Anker Zolo Power Bank 25.000mAh 165W co… · 79,99 € · -20%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B0DCBB2YTR?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-20%</span>
@@ -827,23 +872,8 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="precio"><b>79,99 €</b> <s>99,99 €</s></div>
     <div class="resenas"><span class="vendidos">🛒 1.000+ comprados el mes pasado</span></div>
     
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,14 €</span></div>
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
     <div class="pie">Informatica · <code>B0DCBB2YTR</code></div>
-  </div>
-</article>
-<article class="card" data-dto="20" data-epc="0" data-precio="199.98" data-val="0" data-opi="0" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📲 Tablet" data-marca="" data-marcas=" rep tallanormal vendidos "
-         data-asin="B0GLP51TG7" data-texto="tcl tab a1 plus tablet android 12,2&quot; 2.4k 120hz, 6gb+128gb | procesador 4 nm, batería 8000 mah, diseño unibody metálico, google gemini b0glp51tg7 informatica">
-  <label class="pick"><input type="checkbox" value="B0GLP51TG7" data-desc="TCL Tab A1 Plus Tablet Android 12,2&quot; 2.… · 199,98 € · -20%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0GLP51TG7?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-20%</span>
-    <img src="https://m.media-amazon.com/images/I/41sfqxGW74L._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0GLP51TG7?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">TCL Tab A1 Plus Tablet Android 12,2&quot; 2.4K 120Hz, 6GB+128GB | Procesador 4 NM, Batería 8000 mAh, Diseño Unibody Metálico, Google Gemini</a>
-    <div class="precio"><b>199,98 €</b> <s>249,99 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 50+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
-    <div class="pie">Informatica · <code>B0GLP51TG7</code></div>
   </div>
 </article>
 <article class="card" data-dto="20" data-epc="0" data-precio="199.99" data-val="0" data-opi="0" data-vend="600" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -874,6 +904,21 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
     <div class="pie">Informatica · <code>B0FRG18TLS</code></div>
+  </div>
+</article>
+<article class="card" data-dto="20" data-epc="0" data-precio="399.99" data-val="0" data-opi="0" data-vend="300" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" tallanormal vendidos "
+         data-asin="B0FRG19TD4" data-texto="garmin venu 4 45 mm, smartwatch con gps, gris | pantalla amoled, caja de acero inoxidable, linterna led, salud avanzada y hasta 14 días de batería b0frg19td4 informatica">
+  <label class="pick"><input type="checkbox" value="B0FRG19TD4" data-desc="Garmin Venu 4 45 mm, Smartwatch con GPS… · 399,99 € · -20%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0FRG19TD4?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-20%</span>
+    <img src="https://m.media-amazon.com/images/I/41jQmt0eGOL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0FRG19TD4?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Garmin Venu 4 45 mm, Smartwatch con GPS, Gris | Pantalla AMOLED, caja de acero inoxidable, linterna LED, salud avanzada y hasta 14 días de batería</a>
+    <div class="precio"><b>399,99 €</b> <s>499,99 €</s></div>
+    <div class="resenas"><span class="vendidos">🛒 300+ comprados el mes pasado</span></div>
+    
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
+    <div class="pie">Informatica · <code>B0FRG19TD4</code></div>
   </div>
 </article>
 <article class="card" data-dto="20" data-epc="0" data-precio="799.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -951,6 +996,36 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0GNF76F8J</code></div>
   </div>
 </article>
+<article class="card" data-dto="18" data-epc="0" data-precio="59.99" data-val="0" data-opi="0" data-vend="500" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="📶 Router" data-marca="" data-marcas=" tallanormal vendidos "
+         data-asin="B0CFYMG5J2" data-texto="tp-link archer ax58 - router wifi 6 ax3000, doble banda, 5 puertos ge | amplia cobertura. conexión estable para muchos dispositivos. cpu doble core. compatible con easymesh, control app tether. b0cfymg5j2 informatica">
+  <label class="pick"><input type="checkbox" value="B0CFYMG5J2" data-desc="TP-Link Archer AX58 - Router WiFi 6 AX3… · 59,99 € · -18%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0CFYMG5J2?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-18%</span>
+    <img src="https://m.media-amazon.com/images/I/416mJvumRHL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0CFYMG5J2?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">TP-Link Archer AX58 - Router WiFi 6 AX3000, Doble Banda, 5 Puertos GE | Amplia Cobertura. Conexión Estable para Muchos Dispositivos. CPU Doble Core. Compatible con EasyMesh, Control App Tether.</a>
+    <div class="precio"><b>59,99 €</b> <s>72,74 €</s></div>
+    <div class="resenas"><span class="vendidos">🛒 500+ comprados el mes pasado</span></div>
+    
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
+    <div class="pie">Informatica · <code>B0CFYMG5J2</code></div>
+  </div>
+</article>
+<article class="card" data-dto="18" data-epc="0" data-precio="119.3" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" nueva tallanormal "
+         data-asin="B0GY1R3BWF" data-texto="google fitbit air - pulsera de actividad sin pantalla con monitorización de la actividad física - compatible con ios y android - lavanda + correa deportiva de fitbit air - gris niebla, pequeña b0gy1r3bwf informatica">
+  <label class="pick"><input type="checkbox" value="B0GY1R3BWF" data-desc="Google Fitbit Air - Pulsera de Activida… · 119,30 € · -18%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0GY1R3BWF?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-18%</span>
+    <img src="https://m.media-amazon.com/images/I/41ejpWoHsrL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0GY1R3BWF?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Google Fitbit Air - Pulsera de Actividad sin Pantalla con monitorización de la Actividad física - Compatible con iOS y Android - Lavanda + Correa Deportiva de Fitbit Air - Gris Niebla, pequeña</a>
+    <div class="precio"><b>119,30 €</b> <s>144,98 €</s></div>
+    
+    
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag ">-4% vs mín. 30 días (123,83 €)</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
+    <div class="pie">Informatica · <code>B0GY1R3BWF</code></div>
+  </div>
+</article>
 <article class="card" data-dto="18" data-epc="0" data-precio="139.0" data-val="0" data-opi="0" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="🖥️ Monitor" data-marca="" data-marcas=" rep tallanormal vendidos "
          data-asin="B0HKKDBM7G" data-texto="monitor lg 32u401b-b - 32&#x27;&#x27;, fhd (1920 x 1080), va, 120 hz, 16:9, negro | freesync, srgb 99%, panel va, hdmi 2,0, modo lectura, antiparpadeos, 2026 b0hkkdbm7g informatica">
@@ -1026,19 +1101,34 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0HT3LJSVV</code></div>
   </div>
 </article>
-<article class="card" data-dto="18" data-epc="0" data-precio="1395.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+<article class="card" data-dto="18" data-epc="0" data-precio="1399.56" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="📺 TV" data-marca="" data-marcas=" rep tallanormal "
          data-asin="B0FYHT7FRX" data-texto="hisense pt1se - láser cinema trichroma uhd 4k smart tv, 80-150&quot; | 2300 lúmenes, 110% bt2020, optimización ia, solución hdr total, contraste nativo 3000:1, dolby vision y atmos, imax enhaced b0fyht7frx informatica">
-  <label class="pick"><input type="checkbox" value="B0FYHT7FRX" data-desc="Hisense PT1SE - Láser Cinema Trichroma… · 1.395,00 € · -18%"> Elegir</label>
+  <label class="pick"><input type="checkbox" value="B0FYHT7FRX" data-desc="Hisense PT1SE - Láser Cinema Trichroma… · 1.399,56 € · -18%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B0FYHT7FRX?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-18%</span>
     <img src="https://m.media-amazon.com/images/I/219qrYC1mqL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
   <div class="info">
     <a class="titulo" href="https://www.amazon.es/dp/B0FYHT7FRX?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Hisense PT1SE - Láser Cinema Trichroma UHD 4K Smart TV, 80-150&quot; | 2300 lúmenes, 110% BT2020, Optimización IA, Solución HDR Total, Contraste Nativo 3000:1, Dolby Vision y Atmos, IMAX Enhaced</a>
-    <div class="precio"><b>1.395,00 €</b> <s>1.700,00 €</s></div>
+    <div class="precio"><b>1.399,56 €</b> <s>1.700,00 €</s></div>
     
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
     <div class="pie">Informatica · <code>B0FYHT7FRX</code></div>
+  </div>
+</article>
+<article class="card" data-dto="17" data-epc="0" data-precio="107.84" data-val="4.0" data-opi="436" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="🖥️ Monitor" data-marca="" data-marcas=" min90 tallanormal "
+         data-asin="B0CTMNPBX3" data-texto="prechen monitor portátil táctil de 12.3 pulgadas, hdmi/usbc,1920 x 720 | ips pantalla con soporte plegable/dos altavoces, adecuado para carcasa de pc diy y60, panel de monitor secundario gpu cpu b0ctmnpbx3 informatica">
+  <label class="pick"><input type="checkbox" value="B0CTMNPBX3" data-desc="Prechen Monitor Portátil Táctil de 12.3… · 107,84 € · -17%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0CTMNPBX3?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-17%</span>
+    <img src="https://m.media-amazon.com/images/I/71GsEi4nfHL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0CTMNPBX3?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Prechen Monitor Portátil Táctil de 12.3 Pulgadas, HDMI/USBC,1920 x 720 | IPS Pantalla con Soporte Plegable/Dos Altavoces, Adecuado para Carcasa de PC DIY Y60, Panel de Monitor secundario GPU CPU</a>
+    <div class="precio"><b>107,84 €</b> <s>129,99 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★☆</span> 4,0 (436)</div>
+    
+    <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio mediano</span><span class="tag ">-5% vs mín. 30 días (113,52 €)</span></div>
+    <div class="pie">Informatica · <code>B0CTMNPBX3</code></div>
   </div>
 </article>
 <article class="card" data-dto="17" data-epc="0" data-precio="165.82" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -1054,21 +1144,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
     <div class="pie">Informatica · <code>B0G49LJ8LJ</code></div>
-  </div>
-</article>
-<article class="card" data-dto="17" data-epc="0" data-precio="238.99" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📺 TV" data-marca="" data-marcas=" tallanormal vendidos "
-         data-asin="B0F227Q92B" data-texto="lg 32lr60006la - tv 32&quot; fhd (80 cm), smart tv webos 23, procesador α5 ai gen6, hdr10/hlg, dolby digital plus, ai sound, google assistant, apple airplay, thinq, hdmi, usb, bluetooth, wi-fi b0f227q92b informatica">
-  <label class="pick"><input type="checkbox" value="B0F227Q92B" data-desc="LG 32LR60006LA - TV 32&quot; FHD (80 cm), Sm… · 238,99 € · -17%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0F227Q92B?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-17%</span>
-    <img src="https://m.media-amazon.com/images/I/414-1vYudfL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0F227Q92B?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">LG 32LR60006LA - TV 32&quot; FHD (80 cm), Smart TV webOS 23, Procesador α5 AI Gen6, HDR10/HLG, Dolby Digital Plus, AI Sound, Google Assistant, Apple AirPlay, ThinQ, HDMI, USB, Bluetooth, Wi-Fi</a>
-    <div class="precio"><b>238,99 €</b> <s>289,00 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 200+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Informatica · <code>B0F227Q92B</code></div>
   </div>
 </article>
 <article class="card" data-dto="17" data-epc="0" data-precio="283.62" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -1101,19 +1176,19 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0H5RLCXG8</code></div>
   </div>
 </article>
-<article class="card" data-dto="16" data-epc="0" data-precio="121.45" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" tallanormal "
-         data-asin="B0GY1R3BWF" data-texto="google fitbit air - pulsera de actividad sin pantalla con monitorización de la actividad física - compatible con ios y android - lavanda + correa deportiva de fitbit air - gris niebla, pequeña b0gy1r3bwf informatica">
-  <label class="pick"><input type="checkbox" value="B0GY1R3BWF" data-desc="Google Fitbit Air - Pulsera de Activida… · 121,45 € · -16%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0GY1R3BWF?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-16%</span>
-    <img src="https://m.media-amazon.com/images/I/41ejpWoHsrL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+<article class="card" data-dto="17" data-epc="0" data-precio="499.0" data-val="4.5" data-opi="14" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica | Subdepartamentos"
+         data-cat="📲 Tablet" data-marca="" data-marcas=" min90 nueva ok tallanormal "
+         data-asin="B0G48NSKDK" data-texto="huawei matepad 11.5 s 2026 tablet 2.8k pantalla papermatte ultranítida,gris | 144hz 12+256gb 8800mah 40w supercharge, wifi 6+ bluetooth, teclado extraíble versión español, m-pencil pro,garantía 42 meses b0g48nskdk informatica · subdepartamentos">
+  <label class="pick"><input type="checkbox" value="B0G48NSKDK" data-desc="HUAWEI MatePad 11.5 S 2026 Tablet 2.8K… · 499,00 € · -17%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0G48NSKDK?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-17%</span>
+    <img src="https://m.media-amazon.com/images/I/71mWNkAYhmL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
   <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0GY1R3BWF?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Google Fitbit Air - Pulsera de Actividad sin Pantalla con monitorización de la Actividad física - Compatible con iOS y Android - Lavanda + Correa Deportiva de Fitbit Air - Gris Niebla, pequeña</a>
-    <div class="precio"><b>121,45 €</b> <s>144,98 €</s></div>
+    <a class="titulo" href="https://www.amazon.es/dp/B0G48NSKDK?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">HUAWEI MatePad 11.5 S 2026 Tablet 2.8K Pantalla PaperMatte Ultranítida,Gris | 144Hz 12+256GB 8800mAh 40W SuperCharge, WiFi 6+ Bluetooth, Teclado Extraíble Versión Español, M-Pencil Pro,Garantía 42 meses</a>
+    <div class="precio"><b>499,00 €</b> <s>599,00 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★★</span> 4,5 (14)</div>
     
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag ">-2% vs mín. 30 días (123,83 €)</span></div>
-    <div class="pie">Informatica · <code>B0GY1R3BWF</code></div>
+    <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio recomendado</span><span class="tag ok">Bajada real: -17% vs mín. 30 días (599,00 €)</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
+    <div class="pie">Informatica · Subdepartamentos · <code>B0G48NSKDK</code></div>
   </div>
 </article>
 <article class="card" data-dto="16" data-epc="0" data-precio="158.55" data-val="0" data-opi="0" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -1161,6 +1236,36 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0HQ6CNDBR</code></div>
   </div>
 </article>
+<article class="card" data-dto="16" data-epc="0" data-precio="549.0" data-val="4.7" data-opi="27" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="🖥️ Monitor" data-marca="" data-marcas=" hist tallanormal vendidos "
+         data-asin="B0FWCMJ79Z" data-texto="msi mag 341cqpa qd-oled monitor gaming curvo de 34&quot; uwqhd | 1800r, qd-oled 3440x1440, 175hz 0,03ms, 99 % dci-p3, δe≤2, displayhdr true black 400, kvm - dp 1.4a, hdmi 2.1, type c, negro b0fwcmj79z informatica">
+  <label class="pick"><input type="checkbox" value="B0FWCMJ79Z" data-desc="MSI MAG 341CQPA QD-OLED Monitor gaming… · 549,00 € · -16%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0FWCMJ79Z?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-16%</span>
+    <img src="https://m.media-amazon.com/images/I/81r+3Amhp7L._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0FWCMJ79Z?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">MSI MAG 341CQPA QD-OLED Monitor gaming curvo de 34&quot; UWQHD | 1800R, QD-OLED 3440x1440, 175Hz 0,03ms, 99 % DCI-P3, ΔE≤2, DisplayHDR True Black 400, KVM - DP 1.4a, HDMI 2.1, Type C, Negro</a>
+    <div class="precio"><b>549,00 €</b> <s>655,99 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★★</span> 4,7 (27) · <span class="vendidos">🛒 50+ comprados el mes pasado</span></div>
+    
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio recomendado</span><span class="tag ">-8% vs mín. 30 días (597,55 €)</span></div>
+    <div class="pie">Informatica · <code>B0FWCMJ79Z</code></div>
+  </div>
+</article>
+<article class="card" data-dto="16" data-epc="0" data-precio="759.0" data-val="0" data-opi="0" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica | Subdepartamentos"
+         data-cat="💻 Portátil" data-marca="" data-marcas=" ok tallanormal vendidos "
+         data-asin="B0H2W67C3R" data-texto="hp omnibook 3 ordenador portátil 16&quot; ryzen 7, npu, 16gb, 512ssd, freedos | sin sistema operativo, 16-bw0006nsx, amd ryzen 7 250, npu 16 tops, plata, qwerty español, sin cargador incluido b0h2w67c3r informatica · subdepartamentos">
+  <label class="pick"><input type="checkbox" value="B0H2W67C3R" data-desc="HP OmniBook 3 Ordenador Portátil 16&quot; Ry… · 759,00 € · -16%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0H2W67C3R?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-16%</span>
+    <img src="https://m.media-amazon.com/images/I/71L0cRelqUL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0H2W67C3R?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">HP OmniBook 3 Ordenador Portátil 16&quot; Ryzen 7, NPU, 16GB, 512SSD, FreeDOS | Sin Sistema Operativo, 16-bw0006nsx, AMD Ryzen 7 250, NPU 16 tops, Plata, QWERTY Español, Sin Cargador incluido</a>
+    <div class="precio"><b>759,00 €</b> <s>899,00 €</s></div>
+    <div class="resenas"><span class="vendidos">🛒 50+ comprados el mes pasado</span></div>
+    
+    <div class="tags"><span class="tag ok">Bajada real: -16% vs mín. 30 días (899,00 €)</span></div>
+    <div class="pie">Informatica · Subdepartamentos · <code>B0H2W67C3R</code></div>
+  </div>
+</article>
 <article class="card" data-dto="15" data-epc="0" data-precio="158.55" data-val="0" data-opi="0" data-vend="50" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="⌚ Smartwatch" data-marca="" data-marcas=" rep tallanormal vendidos "
          data-asin="B0B6WR2NNZ" data-texto="fitbit google versa 4, el smartwatch que te ayuda a ponerte en forma, con 3 meses de suscripción al servicio google health premium incluidos, hasta 6 días de batería, negro/aluminio grafito b0b6wr2nnz informatica">
@@ -1174,21 +1279,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     
     <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
     <div class="pie">Informatica · <code>B0B6WR2NNZ</code></div>
-  </div>
-</article>
-<article class="card" data-dto="15" data-epc="0" data-precio="169.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="🖥️ Monitor" data-marca="" data-marcas=" tallanormal "
-         data-asin="B0H3V28FVB" data-texto="lg 27u511sb-b - smart monitor, panel ips, full hd, 120 hz, 27&quot; | resolución 1920x1080, formato 16:9, hdr10, brillo 250 cd/m², srgb 99%, 2 hdmi 2.0, bluetooth, airplay 2 y google cast, negro b0h3v28fvb informatica">
-  <label class="pick"><input type="checkbox" value="B0H3V28FVB" data-desc="LG 27U511SB-B - Smart Monitor, Panel IP… · 169,00 € · -15%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0H3V28FVB?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-15%</span>
-    <img src="https://m.media-amazon.com/images/I/4166vMLXEHL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0H3V28FVB?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">LG 27U511SB-B - Smart Monitor, Panel IPS, Full HD, 120 Hz, 27&quot; | Resolución 1920x1080, Formato 16:9, HDR10, Brillo 250 cd/m², sRGB 99%, 2 HDMI 2.0, Bluetooth, AirPlay 2 y Google Cast, Negro</a>
-    <div class="precio"><b>169,00 €</b> <s>199,00 €</s></div>
-    
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Informatica · <code>B0H3V28FVB</code></div>
   </div>
 </article>
 <article class="card" data-dto="15" data-epc="0" data-precio="229.0" data-val="0" data-opi="0" data-vend="1000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -1416,21 +1506,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0HJB61WH1</code></div>
   </div>
 </article>
-<article class="card" data-dto="13" data-epc="0" data-precio="284.99" data-val="0" data-opi="0" data-vend="400" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📺 TV" data-marca="" data-marcas=" cc tallanormal vendidos "
-         data-asin="B0F8QFTXW9" data-texto="tcl 43t69c 43 pulgadas qled 4k hdr10+ smart tv, google tv, dolby atmos | game master, dolby vision, motion clarity, google assistant, compatible con alexa b0f8qftxw9 informatica">
-  <label class="pick"><input type="checkbox" value="B0F8QFTXW9" data-desc="TCL 43T69C 43 Pulgadas QLED 4K HDR10+ S… · 284,99 € · -13%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0F8QFTXW9?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-13%</span>
-    <img src="https://m.media-amazon.com/images/I/41RrjOUSvuL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0F8QFTXW9?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">TCL 43T69C 43 Pulgadas QLED 4K HDR10+ Smart TV, Google TV, Dolby Atmos | Game Master, Dolby Vision, Motion Clarity, Google Assistant, Compatible con Alexa</a>
-    <div class="precio"><b>284,99 €</b> <s>329,00 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 400+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag cc">💰 Creator Connections · EPC hasta 0,14 €</span></div>
-    <div class="pie">Informatica · <code>B0F8QFTXW9</code></div>
-  </div>
-</article>
 <article class="card" data-dto="13" data-epc="0" data-precio="329.0" data-val="0" data-opi="0" data-vend="100" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="⌚ Smartwatch" data-marca="" data-marcas=" tallanormal vendidos "
          data-asin="B0FK4HM645" data-texto="huawei watch gt 6 pro 46mm gps smartwatch 1.47&#x27;&#x27;amoled, negro | pantalla táctil, hasta 21 días autonomía, ciclismo nivel profesional, nfc, para ios android, análisis ecg,monitoreo de salud b0fk4hm645 informatica">
@@ -1491,21 +1566,6 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0DSPVK9QJ</code></div>
   </div>
 </article>
-<article class="card" data-dto="12" data-epc="0" data-precio="149.99" data-val="0" data-opi="0" data-vend="400" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" tallanormal vendidos "
-         data-asin="B0GJZH9V76" data-texto="amazfit active 3 premium reloj inteligente 45mm gps, batería 12 días | pantalla amoled 1,32&quot; zafiro, 4 gb almacenamiento, nfc, mapas offline, 170+ deportes, running smartwatch para android iphone b0gjzh9v76 informatica">
-  <label class="pick"><input type="checkbox" value="B0GJZH9V76" data-desc="Amazfit Active 3 Premium Reloj Intelige… · 149,99 € · -12%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0GJZH9V76?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-12%</span>
-    <img src="https://m.media-amazon.com/images/I/41ep14mv9AL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0GJZH9V76?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Amazfit Active 3 Premium Reloj Inteligente 45mm GPS, Batería 12 Días | Pantalla AMOLED 1,32&quot; Zafiro, 4 GB Almacenamiento, NFC, Mapas Offline, 170+ deportes, Running Smartwatch para Android iPhone</a>
-    <div class="precio"><b>149,99 €</b> <s>169,90 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 400+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Informatica · <code>B0GJZH9V76</code></div>
-  </div>
-</article>
 <article class="card" data-dto="12" data-epc="0" data-precio="335.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="📺 TV" data-marca="" data-marcas=" tallanormal "
          data-asin="B0H349PPRV" data-texto="philips 43pus8001/12 tv led 4k ambilight 43 pulgadas smart tv | ambilight en 3 lados, pixel precise ultra hd, hdr10+, dolby atmos y dts:x, titan os, 3 hdmi con earc b0h349pprv informatica">
@@ -1551,9 +1611,24 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0HGFCDYZG</code></div>
   </div>
 </article>
-<article class="card" data-dto="11" data-epc="0" data-precio="115.99" data-val="4.4" data-opi="26" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Moviles"
+<article class="card" data-dto="11" data-epc="0" data-precio="79.99" data-val="4.4" data-opi="120" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Auriculares"
+         data-cat="🔋 Powerbank" data-marca="" data-marcas=" ok tallanormal "
+         data-asin="B0G5RDZ15B" data-texto="belkin boostcharge pro batería externa 45w 10000mah cargador apple watch | power bank ultracompacta 3 en 1 10000mah de 45w, cable trenzado usb-c, iphone 18, apple watch, ipad, galaxy y otros b0g5rdz15b auriculares">
+  <label class="pick"><input type="checkbox" value="B0G5RDZ15B" data-desc="Belkin BoostCharge Pro Batería Externa… · 79,99 € · -11%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0G5RDZ15B?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-11%</span>
+    <img src="https://m.media-amazon.com/images/I/51R1Kg+-nCL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0G5RDZ15B?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Belkin BoostCharge Pro Batería Externa 45W 10000mAh Cargador Apple Watch | Power Bank Ultracompacta 3 en 1 10000mAh de 45W, Cable Trenzado USB-C, iPhone 18, Apple Watch, iPad, Galaxy y otros</a>
+    <div class="precio"><b>79,99 €</b> <s>89,99 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★☆</span> 4,4 (120)</div>
+    
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag ok">Bajada real: -11% vs mín. 30 días (89,99 €)</span></div>
+    <div class="pie">Auriculares · <code>B0G5RDZ15B</code></div>
+  </div>
+</article>
+<article class="card" data-dto="11" data-epc="0" data-precio="115.99" data-val="4.4" data-opi="26" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Moviles | Subdepartamentos"
          data-cat="📱 Móvil" data-marca="" data-marcas=" hist ok tallanormal "
-         data-asin="B0HCZBY68X" data-texto="ulefone note 23 móvil libre android 16, 20gb ram (8+12) + 32gb rom, pantalla hd+ de 6,56&quot;, procesador octa-core, batería 5000mah, carga rápida 10w, 4g triple sim, gps, otg, face id, negro b0hczby68x moviles">
+         data-asin="B0HCZBY68X" data-texto="ulefone note 23 móvil libre android 16, 20gb ram (8+12) + 32gb rom, pantalla hd+ de 6,56&quot;, procesador octa-core, batería 5000mah, carga rápida 10w, 4g triple sim, gps, otg, face id, negro b0hczby68x moviles · subdepartamentos">
   <label class="pick"><input type="checkbox" value="B0HCZBY68X" data-desc="Ulefone Note 23 Móvil Libre Android 16,… · 115,99 € · -11%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B0HCZBY68X?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-11%</span>
     <img src="https://m.media-amazon.com/images/I/71z0GBdkuBL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
@@ -1563,52 +1638,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="resenas"><span class="estrellas">★★★★☆</span> 4,4 (26)</div>
     
     <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio recomendado</span><span class="tag ok">Bajada real: -11% vs mín. 30 días (129,99 €)</span></div>
-    <div class="pie">Moviles · <code>B0HCZBY68X</code></div>
-  </div>
-</article>
-<article class="card" data-dto="11" data-epc="0" data-precio="177.5" data-val="0" data-opi="0" data-vend="400" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" masvendido tallanormal vendidos "
-         data-asin="B0GTVCKZNM" data-texto="huawei watch fit 5 smartwatch, gps, 1,82″ pantalla amoled 2500nits, púrpura | diseño ultraligero, pago nfc, 5atm, hasta 10 días autonomía, modos de entrenamiento, seguimiento de salud, para android e ios b0gtvckznm informatica">
-  <label class="pick"><input type="checkbox" value="B0GTVCKZNM" data-desc="HUAWEI Watch FIT 5 Smartwatch, GPS, 1,8… · 177,50 € · -11%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0GTVCKZNM?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-11%</span>
-    <img src="https://m.media-amazon.com/images/I/31cyLzxF9oL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0GTVCKZNM?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">HUAWEI Watch FIT 5 Smartwatch, GPS, 1,82″ Pantalla AMOLED 2500Nits, Púrpura | Diseño Ultraligero, Pago NFC, 5ATM, Hasta 10 Días Autonomía, Modos de Entrenamiento, Seguimiento de Salud, para Android e iOS</a>
-    <div class="precio"><b>177,50 €</b> <s>199,00 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 400+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag masvendido">🏆 Nº 47 más vendido en Electrónica</span><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Informatica · <code>B0GTVCKZNM</code></div>
-  </div>
-</article>
-<article class="card" data-dto="11" data-epc="0" data-precio="217.0" data-val="0" data-opi="0" data-vend="600" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" masvendido tallanormal vendidos "
-         data-asin="B0FQ5TMTTF" data-texto="garmin vívoactive 6, smartwatch con gps, blanco rosado | pantalla amoled, salud, movilidad, sueño avanzado y hasta 11 días de batería b0fq5tmttf informatica">
-  <label class="pick"><input type="checkbox" value="B0FQ5TMTTF" data-desc="Garmin Vívoactive 6, Smartwatch con GPS… · 217,00 € · -11%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0FQ5TMTTF?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-11%</span>
-    <img src="https://m.media-amazon.com/images/I/41NaNz9TlaL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0FQ5TMTTF?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Garmin Vívoactive 6, Smartwatch con GPS, Blanco Rosado | Pantalla AMOLED, salud, movilidad, sueño avanzado y hasta 11 días de batería</a>
-    <div class="precio"><b>217,00 €</b> <s>244,39 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 600+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag masvendido">🏆 Nº 42 más vendido en Electrónica</span><span class="tag ">Antes = precio recomendado</span></div>
-    <div class="pie">Informatica · <code>B0FQ5TMTTF</code></div>
-  </div>
-</article>
-<article class="card" data-dto="11" data-epc="0" data-precio="399.0" data-val="0" data-opi="0" data-vend="200" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="⌚ Smartwatch" data-marca="" data-marcas=" rep tallanormal vendidos "
-         data-asin="B0HJB5CDBL" data-texto="apple watch series 12 gps 42 mm, caja de aluminio en negro | correa deportiva negra - talla s/m. salud + fitness + control del sueño, frecuencia cardiaca, seguridad b0hjb5cdbl informatica">
-  <label class="pick"><input type="checkbox" value="B0HJB5CDBL" data-desc="Apple Watch Series 12 GPS 42 mm, Caja d… · 399,00 € · -11%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0HJB5CDBL?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-11%</span>
-    <img src="https://m.media-amazon.com/images/I/31o1tv-YDNL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0HJB5CDBL?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Apple Watch Series 12 GPS 42 mm, Caja de Aluminio en Negro | Correa deportiva negra - Talla S/M. Salud + Fitness + Control del Sueño, Frecuencia Cardiaca, Seguridad</a>
-    <div class="precio"><b>399,00 €</b> <s>449,00 €</s></div>
-    <div class="resenas"><span class="vendidos">🛒 200+ comprados el mes pasado</span></div>
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag rep">🔁 3+ días en oferta</span></div>
-    <div class="pie">Informatica · <code>B0HJB5CDBL</code></div>
+    <div class="pie">Moviles · Subdepartamentos · <code>B0HCZBY68X</code></div>
   </div>
 </article>
 <article class="card" data-dto="11" data-epc="0" data-precio="425.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
@@ -1641,6 +1671,36 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0GQVLW917</code></div>
   </div>
 </article>
+<article class="card" data-dto="10" data-epc="0" data-precio="85.49" data-val="4.5" data-opi="493" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Auriculares"
+         data-cat="🔋 Powerbank" data-marca="" data-marcas=" min90 tallanormal "
+         data-asin="B0F37QVBNM" data-texto="ugreen magflow qi2 25w power bank inalámbrico 20000mah cable usb c pd 45w | batería externa magsafe carga rápida magnético con pntalla digital compatible con iphone duo 18 pro max 17 16 15 14 13 12 b0f37qvbnm auriculares">
+  <label class="pick"><input type="checkbox" value="B0F37QVBNM" data-desc="UGREEN Magflow Qi2 25W Power Bank Inalá… · 85,49 € · -10%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0F37QVBNM?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-10%</span>
+    <img src="https://m.media-amazon.com/images/I/51rqZkrsvPL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0F37QVBNM?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">UGREEN Magflow Qi2 25W Power Bank Inalámbrico 20000mAh Cable USB C PD 45W | Batería Externa Magsafe Carga Rápida Magnético con Pntalla Digital Compatible con iPhone Duo 18 Pro Max 17 16 15 14 13 12</a>
+    <div class="precio"><b>85,49 €</b> <s>94,99 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★★</span> 4,5 (493)</div>
+    
+    <div class="tags"><span class="tag min90">⭐ Precio más bajo en 3 meses</span><span class="tag ">Antes = precio mediano</span><span class="tag ">-5% vs mín. 30 días (89,99 €)</span></div>
+    <div class="pie">Auriculares · <code>B0F37QVBNM</code></div>
+  </div>
+</article>
+<article class="card" data-dto="10" data-epc="0" data-precio="102.54" data-val="4.3" data-opi="44" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
+         data-cat="📶 Router" data-marca="" data-marcas=" hist ok tallanormal "
+         data-asin="B0FJLSSJQJ" data-texto="cudy router wi-fi industrial 4g lte cat 4 n300, rs232/422/485, e/s, ir04 | 4g cat. 4 a 150 mbps, wi-fi 4 n300, 4 puertos poe de 100 m, 2 ranuras sim, rs232/422/485/adc/e/s/usb, ip30, de -40 a 75 °c b0fjlssjqj informatica">
+  <label class="pick"><input type="checkbox" value="B0FJLSSJQJ" data-desc="Cudy Router Wi-Fi industrial 4G LTE Cat… · 102,54 € · -10%"> Elegir</label>
+  <a class="foto" href="https://www.amazon.es/dp/B0FJLSSJQJ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-10%</span>
+    <img src="https://m.media-amazon.com/images/I/51fHheJeUGL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
+  <div class="info">
+    <a class="titulo" href="https://www.amazon.es/dp/B0FJLSSJQJ?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Cudy Router Wi-Fi industrial 4G LTE Cat 4 N300, RS232/422/485, E/S, IR04 | 4G Cat. 4 a 150 Mbps, Wi-Fi 4 N300, 4 puertos PoE de 100 M, 2 ranuras SIM, RS232/422/485/ADC/E/S/USB, IP30, de -40 a 75 °C</a>
+    <div class="precio"><b>102,54 €</b> <s>113,62 €</s></div>
+    <div class="resenas"><span class="estrellas">★★★★☆</span> 4,3 (44)</div>
+    
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio mediano</span><span class="tag ok">Bajada real: -36% vs mín. 30 días (159,90 €)</span></div>
+    <div class="pie">Informatica · <code>B0FJLSSJQJ</code></div>
+  </div>
+</article>
 <article class="card" data-dto="10" data-epc="0" data-precio="179.0" data-val="0" data-opi="0" data-vend="300" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
          data-cat="⌚ Smartwatch" data-marca="" data-marcas=" rep tallanormal vendidos "
          data-asin="B0GT9K3YBY" data-texto="huawei watch fit 5 smartwatch, gps, 1,82″ pantalla amoled, 2500 nits, negro | diseño ultraligero, pago nfc, 5atm, hasta 10 días autonomía, modos de entrenamiento, seguimiento de salud, para android e ios b0gt9k3yby informatica">
@@ -1656,38 +1716,8 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="pie">Informatica · <code>B0GT9K3YBY</code></div>
   </div>
 </article>
-<article class="card" data-dto="10" data-epc="0" data-precio="447.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📲 Tablet" data-marca="" data-marcas=" nueva tallanormal "
-         data-asin="B0HS919S68" data-texto="samsung x300 galaxy tab active 5 wifi ee (8&#x27;&#x27; - 6/128gb) green/black (reacondicionado) b0hs919s68 informatica">
-  <label class="pick"><input type="checkbox" value="B0HS919S68" data-desc="Samsung X300 Galaxy Tab Active 5 WiFi E… · 447,00 € · -10%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0HS919S68?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-10%</span>
-    <img src="https://m.media-amazon.com/images/I/21v8QSohVNL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0HS919S68?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">Samsung X300 Galaxy Tab Active 5 WiFi EE (8&#x27;&#x27; - 6/128GB) Green/Black (Reacondicionado)</a>
-    <div class="precio"><b>447,00 €</b> <s>495,00 €</s></div>
-    
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag ">-5% vs mín. 30 días (470,99 €)</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
-    <div class="pie">Informatica · <code>B0HS919S68</code></div>
-  </div>
-</article>
-<article class="card" data-dto="10" data-epc="0" data-precio="537.96" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="📶 Router" data-marca="" data-marcas=" nueva tallanormal "
-         data-asin="B0G743TC24" data-texto="netgear nighthawk m7 router 5g con esim, wifi 7, hasta 3,6 gbps | hotspot portátil desbloqueado, esim y sim, 140 países, 32 dispositivos, seguridad mejorada, batería 10h, mh7150 b0g743tc24 informatica">
-  <label class="pick"><input type="checkbox" value="B0G743TC24" data-desc="NETGEAR Nighthawk M7 Router 5G con eSIM… · 537,96 € · -10%"> Elegir</label>
-  <a class="foto" href="https://www.amazon.es/dp/B0G743TC24?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-10%</span>
-    <img src="https://m.media-amazon.com/images/I/31kBFqx3NKL._SL400_.jpg" alt="" loading="lazy" decoding="async"></a>
-  <div class="info">
-    <a class="titulo" href="https://www.amazon.es/dp/B0G743TC24?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener">NETGEAR Nighthawk M7 Router 5G con eSIM, WiFi 7, hasta 3,6 Gbps | Hotspot Portátil Desbloqueado, eSIM y SIM, 140 Países, 32 Dispositivos, Seguridad Mejorada, Batería 10h, MH7150</a>
-    <div class="precio"><b>537,96 €</b> <s>599,99 €</s></div>
-    
-    
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
-    <div class="pie">Informatica · <code>B0G743TC24</code></div>
-  </div>
-</article>
 <article class="card" data-dto="10" data-epc="0" data-precio="849.0" data-val="0" data-opi="0" data-vend="0" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Informatica"
-         data-cat="🖥️ Monitor" data-marca="" data-marcas=" hist nueva tallanormal "
+         data-cat="🖥️ Monitor" data-marca="" data-marcas=" hist tallanormal "
          data-asin="B0H2D44S1Y" data-texto="tcl 32x3a monitor gaming oled+ 31,5 pulgadas, 4k 240hz, fhd 480hz, 0,03ms | audio by bang &amp; olufsen, antirreflejos, 1.300 nits de brillo máximo, amd freesync premium pro, usb-c 90w pd b0h2d44s1y informatica">
   <label class="pick"><input type="checkbox" value="B0H2D44S1Y" data-desc="TCL 32X3A Monitor Gaming OLED+ 31,5 Pul… · 849,00 € · -10%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B0H2D44S1Y?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-10%</span>
@@ -1697,12 +1727,12 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="precio"><b>849,00 €</b> <s>939,00 €</s></div>
     
     
-    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
+    <div class="tags"><span class="tag hist">⭐ Mínimo histórico</span><span class="tag ">Antes = precio recomendado</span></div>
     <div class="pie">Informatica · <code>B0H2D44S1Y</code></div>
   </div>
 </article>
 <article class="card" data-dto="4" data-epc="0" data-precio="85.99" data-val="0" data-opi="0" data-vend="5000" data-sobremin="9999" data-real="-999" data-cambio="9999" data-grupo="Moviles"
-         data-cat="Otros" data-marca="" data-marcas=" nueva tallanormal vendidos "
+         data-cat="Otros" data-marca="" data-marcas=" tallanormal vendidos "
          data-asin="B09B8RF4PY" data-texto="echo dot (modelo de 2022) | altavoz inteligente wifi y bluetooth, con sonido más potente y de mayor amplitud | azul marino, con acceso anticipado a alexa+ b09b8rf4py moviles">
   <label class="pick"><input type="checkbox" value="B09B8RF4PY" data-desc="Echo Dot (modelo de 2022) | Altavoz int… · 85,99 € · -4%"> Elegir</label>
   <a class="foto" href="https://www.amazon.es/dp/B09B8RF4PY?tag=canaltelegramelo-21&amp;th=1&amp;psc=1" target="_blank" rel="noopener"><span class="dto">-4%</span>
@@ -1712,7 +1742,7 @@ main { display:grid; gap:16px; padding:20px; grid-template-columns:repeat(auto-f
     <div class="precio"><b>85,99 €</b> <s>89,99 €</s></div>
     <div class="resenas"><span class="vendidos">🛒 5.000+ comprados el mes pasado</span></div>
     
-    <div class="tags"><span class="tag ">Antes = precio recomendado</span><span class="tag nueva">🆕 Oferta nueva (bajó en las últimas 24 h)</span></div>
+    <div class="tags"><span class="tag ">Antes = precio recomendado</span></div>
     <div class="pie">Moviles · <code>B09B8RF4PY</code></div>
   </div>
 </article></main>
